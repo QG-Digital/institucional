@@ -2,7 +2,7 @@
 // ===================== LINK DA ISO =====================
 // Quando tiver o link da ISO, cole entre as aspas abaixo e publique.
 // Os dois botões "Download ISO" do site acendem sozinhos (some o "em breve").
-var LINK_ISO = 'https://drive.google.com/file/d/1evfd_GMjXOXoplr1Biyeis1b7awUiQ6c/view?usp=sharing';
+var LINK_ISO = 'https://drive.google.com/file/d/1ZE5aIzFd9LGyyiAL8A9L3SnWoHuIJUDv/view?usp=sharing';   // ISO Light de 06/12 (Light Studio 2.0.1, sem o travamento em "Um momento...")
 // =======================================================
 
 (function () {
