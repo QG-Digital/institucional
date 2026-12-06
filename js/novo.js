@@ -2,9 +2,8 @@
 // ===================== LINK DA ISO =====================
 // Quando tiver o link da ISO, cole entre as aspas abaixo e publique.
 // Os dois botões "Download ISO" do site acendem sozinhos (some o "em breve").
-var LINK_ISO = 'https://drive.google.com/file/d/1zxQQpSzyavtwJIpjcyS7G2vzlFGC7I3N/view?usp=sharing';   // ISO Light de 06/12 (Light Studio 2.0.2: usuário Light pede a senha no 1º login, downloads corrigidos)
+var LINK_ISO = 'https://drive.google.com/file/d/1efs_tYw3PYuht_JrJmNgcAYrrBD0cQcJ/view?usp=sharing';   // ISO Light de 06/12 (Light Studio 2.0.2: usuário Light pede a senha no 1º login, downloads corrigidos)
 // =======================================================
-
 (function () {
   'use strict';
   if (LINK_ISO) {
