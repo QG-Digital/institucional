@@ -2,7 +2,7 @@
 // ===================== LINK DA ISO =====================
 // Quando tiver o link da ISO, cole entre as aspas abaixo e publique.
 // Os dois botões "Download ISO" do site acendem sozinhos (some o "em breve").
-var LINK_ISO = '';
+var LINK_ISO = 'https://drive.google.com/file/d/1evfd_GMjXOXoplr1Biyeis1b7awUiQ6c/view?usp=sharing';
 // =======================================================
 
 (function () {
@@ -10,6 +10,7 @@ var LINK_ISO = '';
   if (LINK_ISO) {
     document.querySelectorAll('.btn-iso').forEach(function (b) {
       b.href = LINK_ISO;
+      b.target = '_blank'; b.rel = 'noopener';
       b.removeAttribute('aria-disabled');
       b.removeAttribute('title');
       b.classList.remove('desligado');
@@ -39,11 +40,12 @@ var LINK_ISO = '';
 
   // cabeçalho
   var cab = document.getElementById('cabecalho');
-  function rolar() { cab.classList.toggle('rolou', window.scrollY > 30); marcarAba(); }
+  var fixo = cab.classList.contains('rolou');   // páginas internas: cabeçalho sempre escuro
+  function rolar() { if (!fixo) cab.classList.toggle('rolou', window.scrollY > 30); marcarAba(); }
 
   // aba ativa conforme a seção na tela
   var abas = Array.prototype.slice.call(document.querySelectorAll('#abas a'));
-  var secoes = abas.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  var secoes = abas.map(function (a) { var h = a.getAttribute('href'); return h.charAt(0) === '#' ? document.querySelector(h) : null; });
   function marcarAba() {
     var y = window.scrollY + 160, atual = -1;
     secoes.forEach(function (s, i) { if (s && s.offsetTop <= y) atual = i; });
