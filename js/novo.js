@@ -1,7 +1,7 @@
 /* QG.Digital - site novo: ondas, abas, vitrine e menu */
 (function () {
   'use strict';
-  var CORES = { mar: '#0d1b3e', nevoa: '#f2f5fa', laranja: '#fa8700' };
+  var CORES = { mar: '#0d1b3e', nevoa: '#f2f5fa', laranja: '#fa8700', fundo: '#080f22' };
 
   // uma onda com dois períodos lado a lado: anda 50% e volta ao começo sem emenda
   function caminho(amp, fase, fecha) {
