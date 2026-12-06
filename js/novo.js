@@ -1,6 +1,22 @@
 /* QG.Digital - site novo: ondas, abas, vitrine e menu */
+// ===================== LINK DA ISO =====================
+// Quando tiver o link da ISO, cole entre as aspas abaixo e publique.
+// Os dois botões "Download ISO" do site acendem sozinhos (some o "em breve").
+var LINK_ISO = '';
+// =======================================================
+
 (function () {
   'use strict';
+  if (LINK_ISO) {
+    document.querySelectorAll('.btn-iso').forEach(function (b) {
+      b.href = LINK_ISO;
+      b.removeAttribute('aria-disabled');
+      b.removeAttribute('title');
+      b.classList.remove('desligado');
+      b.classList.add(b.classList.contains('grande') ? 'vazado' : 'linha');
+      var s = b.querySelector('small'); if (s) s.remove();
+    });
+  }
   var CORES = { mar: '#0d1b3e', nevoa: '#f2f5fa', laranja: '#fa8700', fundo: '#080f22' };
 
   // uma onda com dois períodos lado a lado: anda 50% e volta ao começo sem emenda
