@@ -22,7 +22,9 @@
     "sameAs": ["https://www.instagram.com/quebra_galho.digital/", "https://github.com/QG-Digital"]
   }
   </script>
-  <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <link rel="stylesheet" href="css/novo.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-907HZXWV6Z"></script>
@@ -202,8 +204,10 @@
                 </ul>
                 <div class="botoes">
                   <a href="https://github.com/QG-Digital/light-windows/releases/latest/download/LightStudio-Creator-Windows.zip" class="btn laranja"><i class="fas fa-download"></i> Download Creator</a>
-                  <a href="#light-studio" class="btn linha">Conhecer o projeto</a>
+                  <a class="btn linha btn-iso" aria-disabled="true" title="Em breve"><i class="fas fa-compact-disc"></i> Download ISO <small>em breve</small></a>
+                  <a href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener" class="btn linha"><i class="fab fa-github"></i> Repositório</a>
                 </div>
+                <p class="mais"><a href="#light-studio">Conhecer o projeto Light Studio</a></p>
               </div>
               <img class="produto-tela" src="img/light-studio/leveza.png" width="1280" height="800" alt="Tela Leveza do Light Studio" loading="lazy">
             </article>
@@ -225,7 +229,7 @@
           </div>
         </div>
 
-        <div class="aberto">
+        <div class="bloco-aberto">
           <i class="fab fa-github" aria-hidden="true"></i>
           <div>
             <b>O compilador é 100% código aberto.</b>
@@ -261,7 +265,7 @@
 
         <div class="botoes pl-botoes">
           <a href="https://github.com/QG-Digital/light-windows/releases/latest/download/LightStudio-Creator-Windows.zip" class="btn laranja grande"><i class="fas fa-download"></i> Download Creator</a>
-          <a class="btn desligado grande" aria-disabled="true" title="Em breve"><i class="fas fa-compact-disc"></i> Download ISO <small>em breve</small></a>
+          <a class="btn desligado grande btn-iso" aria-disabled="true" title="Em breve"><i class="fas fa-compact-disc"></i> Download ISO <small>em breve</small></a>
           <a href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener" class="btn vazado grande"><i class="fab fa-github"></i> Repositório</a>
         </div>
         <p class="pl-nota">Windows 10/11 · pede administrador ao abrir · a ativação continua sendo com a sua licença do Windows.</p>
