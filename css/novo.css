@@ -1,16 +1,14 @@
 /* QG.Digital - site institucional (versão nova, prévia)
    Ideia: o site é um mar. Cada seção é uma faixa de cor e as seções se ligam por ondas
-   que não param de andar. Azul-marinho e laranja da marca; Unbounded nos títulos, Onest no texto. */
-@font-face { font-family: "Unbounded"; src: url("../fonts/unbounded.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
-@font-face { font-family: "Onest"; src: url("../fonts/onest.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+   que não param de andar. Azul-marinho e laranja da marca; fonte Poppins (a de sempre). */
 :root {
   --mar: #0d1b3e; --mar2: #162d5e; --mar3: #22396e; --fundo-mar: #080f22;
   --laranja: #fa8700; --laranja-claro: #ffaa33; --laranja-escuro: #d97000;
   --nevoa: #f2f5fa; --branco: #ffffff; --linha: #dbe1ec;
   --tinta: #0d1b3e; --tinta2: #44506a; --tinta3: #7a849a; --claro2: #b9c3d9;
   --zap: #25d366;
-  --titulo: "Unbounded", "Segoe UI", sans-serif;
-  --texto: "Onest", "Segoe UI", system-ui, sans-serif;
+  --titulo: "Poppins", "Segoe UI", sans-serif;
+  --texto: "Poppins", "Segoe UI", system-ui, sans-serif;
   --r: 14px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -19,7 +17,7 @@ body { font-family: var(--texto); color: var(--tinta2); background: var(--nevoa)
 img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--laranja); outline-offset: 3px; border-radius: 4px; }
-h1, h2, h3, h4 { font-family: var(--titulo); color: var(--tinta); font-weight: 700; letter-spacing: -.02em; line-height: 1.12; }
+h1, h2, h3, h4 { font-family: var(--titulo); color: var(--tinta); font-weight: 700; letter-spacing: -.01em; line-height: 1.12; }
 .faixa { width: min(1180px, 100% - 48px); margin-inline: auto; }
 
 /* cores das faixas */
@@ -32,7 +30,7 @@ section { position: relative; }
 
 /* ---------- abertura (loader) ---------- */
 .loader { position: fixed; inset: 0; background: var(--fundo-mar); display: grid; place-content: center; gap: 22px; justify-items: center; z-index: 1000;
-  animation: some .6s ease 1.1s forwards; }
+  animation: some .7s ease 2.4s forwards; }
 .loader-logo { font-family: var(--titulo); font-size: clamp(30px, 6vw, 46px); font-weight: 800; color: #fff; letter-spacing: -.02em; }
 .loader-logo span { color: var(--laranja); }
 .loader-dots { display: flex; gap: 8px; }
@@ -88,7 +86,7 @@ section:has(> .ondas) { padding-bottom: 150px !important; }
 .hero { padding: 150px 0 0; overflow: hidden; background: radial-gradient(1200px 600px at 85% 10%, var(--mar2), transparent 60%), var(--mar); }
 .hero-grade { display: grid; grid-template-columns: 1.05fr 1fr; gap: 56px; align-items: center; }
 .onde { display: inline-flex; gap: 8px; align-items: center; color: var(--laranja-claro); font-weight: 600; font-size: 15px; }
-.hero h1 { font-size: clamp(36px, 4.6vw, 60px); font-weight: 800; letter-spacing: -.035em; margin-top: 18px; text-wrap: balance; }
+.hero h1 { font-size: clamp(36px, 4.6vw, 60px); font-weight: 800; letter-spacing: -.02em; margin-top: 18px; text-wrap: balance; }
 .hero-sub { font-size: 19px; margin-top: 22px; max-width: 34em; color: var(--claro2); }
 .hero-tela { position: relative; }
 .janela { border-radius: var(--r); overflow: hidden; background: #fff; box-shadow: 0 30px 80px rgba(0, 0, 0, .45); transform: perspective(1400px) rotateY(-7deg) rotateX(2deg); }
@@ -247,11 +245,11 @@ section:has(> .ondas) { padding-bottom: 150px !important; }
 .pl-nome { color: var(--laranja-claro); font-weight: 700; font-size: 15px; }
 .projeto-light h2 { font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -.03em; margin-top: 6px; text-wrap: balance; }
 .pl-sub { margin-top: 12px; font-size: 18px; max-width: 40em; }
-.aberto { display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center; margin-top: 40px; padding: 24px 28px; border-radius: 18px;
+.bloco-aberto { display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center; margin-top: 40px; padding: 24px 28px; border-radius: 18px;
   background: linear-gradient(90deg, rgba(37, 211, 102, .1), rgba(37, 211, 102, .03)); border: 1px solid rgba(37, 211, 102, .35); }
-.aberto > i { font-size: 44px; color: #fff; }
-.aberto b { font-family: var(--titulo); font-size: 20px; color: #fff; font-weight: 700; letter-spacing: -.02em; }
-.aberto p { margin-top: 4px; font-size: 16px; max-width: 46em; }
+.bloco-aberto > i { font-size: 44px; color: #fff; }
+.bloco-aberto b { font-family: var(--titulo); font-size: 20px; color: #fff; font-weight: 700; letter-spacing: -.02em; }
+.bloco-aberto p { margin-top: 4px; font-size: 16px; max-width: 46em; }
 .btn.claro { background: #fff; color: var(--mar); }
 .btn.claro:hover { background: #e9eef7; }
 .pl-dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
@@ -268,7 +266,14 @@ section:has(> .ondas) { padding-bottom: 150px !important; }
 .btn.desligado small { font-size: 12px; font-weight: 600; background: rgba(255, 255, 255, .1); padding: 2px 8px; border-radius: 999px; margin-left: 4px; }
 .pl-nota { margin-top: 14px; font-size: 14px; color: var(--tinta3); }
 @media (max-width: 1000px) {
-  .pl-dupla, .aberto { grid-template-columns: 1fr; }
+  .pl-dupla, .bloco-aberto { grid-template-columns: 1fr; }
   .pl-topo { grid-template-columns: 1fr; }
   .logo-light.grande { width: 72px; height: 72px; padding: 12px; }
 }
+
+/* botão do Download ISO: apagado enquanto o link não existe (o link fica no topo do js/novo.js) */
+.btn-iso[aria-disabled="true"] { opacity: .5; cursor: not-allowed; }
+.btn-iso small { font-size: 12px; font-weight: 600; background: rgba(13, 27, 62, .08); padding: 2px 8px; border-radius: 999px; margin-left: 2px; }
+.btn.desligado.btn-iso[aria-disabled="true"] { opacity: 1; }
+.mais { margin-top: 14px; font-size: 15px; }
+.mais a { color: var(--laranja-escuro); font-weight: 600; }
