@@ -1,506 +1,318 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<!-- Google tag (gtag.js) - Google Analytics G-907HZXWV6Z -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-907HZXWV6Z"></script>
-<script>
-window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
-gtag('js',new Date());gtag('config','G-907HZXWV6Z');
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
-var app=/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
-if(app)gtag('event',app==='whatsapp'?'contato_whatsapp':'generate_lead',{app_name:app,link_url:h});},true);
-</script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>QG.Digital | Tecnologia que trabalha por você</title>
-  <meta name="description" content="QG.Digital — empresa de tecnologia com produtos digitais que automatizam o dia a dia de quem tem um negócio. Conheça o LocalInsta, que mantém o seu Instagram sempre ativo.">
-  <meta name="theme-color" content="#0d1b3e">
+  <meta name="description" content="A QG.Digital cria produtos digitais que automatizam o dia a dia de quem tem um negócio: LocalInsta, Extrator de Empresas, Pesquisa Receita, Ponto do Estoque e Para o Seu Negócio. Londrina, PR.">
+  <link rel="canonical" href="https://qg-digital.github.io/institucional/">
   <meta property="og:title" content="QG.Digital | Tecnologia que trabalha por você">
-  <meta property="og:description" content="Produtos digitais da QG.Digital. O primeiro, o LocalInsta, mantém o seu Instagram sempre ativo.">
+  <meta property="og:description" content="Produtos digitais que automatizam o dia a dia de quem tem um negócio.">
   <meta property="og:url" content="https://qg-digital.github.io/institucional/">
-  <meta property="og:type" content="website">
-  <meta property="og:image" content="https://localinsta.com.br/assets/media/localinsta-rebrand-v1210.webp">
-  <link rel="icon" type="image/svg+xml" href="img/qg-logo.svg">
-
+  <meta name="theme-color" content="#0d1b3e">
+  <link rel="icon" href="img/qg-logo.svg">
+  <meta property="og:image" content="https://qg-digital.github.io/institucional/img/qg-logo-branca.png">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "QG.Digital",
     "url": "https://qg-digital.github.io/institucional/",
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+55-43-9697-5141",
-      "contactType": "customer service",
-      "areaServed": "BR",
-      "availableLanguage": "Portuguese"
-    },
+    "contactPoint": { "@type": "ContactPoint", "telephone": "+55-43-9697-5141", "contactType": "customer service", "areaServed": "BR", "availableLanguage": "Portuguese" },
     "sameAs": ["https://www.instagram.com/quebra_galho.digital/", "https://github.com/QG-Digital"]
   }
   </script>
-
+  <link rel="preload" href="fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/apps.css">
+  <link rel="stylesheet" href="css/novo.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-907HZXWV6Z"></script>
+  <script>
+    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('js',new Date());gtag('config','G-907HZXWV6Z');
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
+    var app=/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
+    if(app)gtag('event',app==='whatsapp'?'contato_whatsapp':'generate_lead',{app_name:app,link_url:h});},true);
+  </script>
 </head>
 <body id="topo">
 
-  <!-- Loader -->
-  <div class="loader" id="loader">
-    <div class="loader-inner">
-      <div class="loader-logo">QG<span>.</span>Digital</div>
-      <div class="loader-dots">
-        <div class="loader-dot"></div>
-        <div class="loader-dot"></div>
-        <div class="loader-dot"></div>
-      </div>
-    </div>
+  <!-- abertura (o mesmo loader de sempre) -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-logo">QG<span>.</span>Digital</div>
+    <div class="loader-dots"><i></i><i></i><i></i></div>
   </div>
 
-  <!-- Header -->
-  <header class="header" id="header">
-    <div class="container">
-      <a href="#topo" class="logo" aria-label="QG Digital"><img src="img/qg-logo.svg" alt="QG Digital" width="55" height="46"></a>
-      <nav class="nav">
-        <button class="menu-toggle" id="menuToggle" aria-label="Menu">
-          <i class="fas fa-bars"></i>
-        </button>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#topo" class="nav-link active">Início</a></li>
-          <li><a href="#produtos" class="nav-link">Produtos</a></li>
-          <li><a href="#sobre" class="nav-link">A QG Digital</a></li>
-          <li><a href="#fundador" class="nav-link">Fundador</a></li>
-          <li><a href="#trajetoria" class="nav-link">Trajetória</a></li>
-          <li><a href="https://wa.me/554396975141?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20aplicativos%20da%20QG.Digital" target="_blank" rel="noopener" class="nav-link nav-cta"><i class="fab fa-whatsapp"></i> Falar Agora</a></li>
-        </ul>
+  <header class="topo" id="cabecalho">
+    <div class="faixa">
+      <a href="#topo" class="marca" aria-label="QG.Digital, voltar ao início"><img src="img/qg-logo-branca.png" alt="QG.Digital" width="58" height="48"></a>
+      <nav class="abas" id="abas" aria-label="Seções do site">
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">A QG Digital</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#fundador">Fundador</a>
+        <a href="#duvidas">Dúvidas</a>
       </nav>
+      <a class="zap" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20aplicativos%20da%20QG.Digital" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>Falar no WhatsApp</span></a>
+      <button class="menu" id="menu" aria-label="Abrir o menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
     </div>
   </header>
 
   <main>
-
-    <!-- Hero -->
-    <section class="hero-home has-wave">
-      <div class="container">
-        <div class="hero-content">
-          <div class="hero-badge">
-            <i class="fas fa-laptop-code"></i>
-            Empresa de tecnologia · Londrina, PR
+    <!-- ======================= abertura ======================= -->
+    <section class="hero mar">
+      <div class="faixa hero-grade">
+        <div class="hero-texto">
+          <p class="onde"><i class="fas fa-location-dot"></i> Feito em Londrina, PR, desde 2020</p>
+          <h1>Tecnologia que trabalha por você, todo dia.</h1>
+          <p class="hero-sub">A QG.Digital cria programas que fazem o trabalho repetitivo de quem tem um negócio: postar no Instagram, achar clientes, controlar o estoque, fazer orçamento.</p>
+          <div class="botoes">
+            <a href="#produtos" class="btn laranja">Ver os produtos</a>
+            <a href="https://localinsta.com.br/" target="_blank" rel="noopener" class="btn vazado">Conhecer o LocalInsta</a>
           </div>
-          <h1>
-            Tecnologia que<br>
-            trabalha por você,<br>
-            <span class="highlight">todo dia.</span>
-          </h1>
-          <p class="hero-sub">
-            A QG.Digital é uma empresa de tecnologia que cria produtos digitais para automatizar o dia a dia de quem tem um negócio. O primeiro, o LocalInsta, já está no ar e mantém o seu Instagram sempre ativo.
-          </p>
-          <div class="hero-ctas">
-            <a href="https://localinsta.com.br/" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
-              <i class="fas fa-arrow-up-right-from-square"></i> Conhecer o LocalInsta
-            </a>
-            <a href="#produtos" class="btn btn-secondary btn-lg">
-              Ver produtos
-            </a>
-          </div>
-          <a href="#produtos" class="scroll-hint"><i class="fas fa-arrow-down"></i> Role para conhecer</a>
         </div>
-        <div class="hero-visual">
-          <div class="hero-window">
-            <div class="hero-window-bar"><img src="https://localinsta.com.br/logo.png" alt=""><span>LocalInsta</span><i><b></b><b></b><b></b></i></div>
-            <img src="https://localinsta.com.br/assets/media/localinsta-tour-tela.jpg" width="1280" height="800" alt="Tela do LocalInsta em funcionamento">
+        <figure class="hero-tela">
+          <div class="janela">
+            <div class="janela-barra"><img src="https://localinsta.com.br/logo.png" alt="" width="18" height="18">LocalInsta<span><i></i><i></i><i></i></span></div>
+            <img src="https://localinsta.com.br/assets/media/localinsta-tour-tela.jpg" width="1280" height="800" alt="Tela do LocalInsta publicando no Instagram">
           </div>
-          <div class="hero-stats">
-            <div class="hero-stat">
-              <strong>30 dias</strong>
-              <span>Teste grátis do LocalInsta</span>
-            </div>
-            <div class="hero-stat">
-              <strong>IA</strong>
-              <span>Escreve as legendas</span>
-            </div>
-            <div class="hero-stat">
-              <strong>2020</strong>
-              <span>Desde quando criamos software</span>
-            </div>
+          <figcaption><b>400+</b> pessoas usam o LocalInsta pra manter o Instagram ativo</figcaption>
+        </figure>
+      </div>
+      <div class="ondas" data-para="nevoa" data-crista></div>
+    </section>
+
+    <!-- ======================= produtos ======================= -->
+    <section class="produtos nevoa" id="produtos">
+      <div class="faixa">
+        <div class="titulo-secao">
+          <h2>Seis programas, cada um resolve uma tarefa.</h2>
+          <p>Escolha um pra ver como funciona. Os que rodam no Windows você baixa e usa; os online abrem no navegador, no computador ou no celular.</p>
+        </div>
+
+        <div class="vitrine" id="vitrine">
+          <div class="vitrine-lista" role="tablist" aria-label="Produtos">
+            <button role="tab" aria-selected="true" aria-controls="p-localinsta" id="t-localinsta"><img src="https://localinsta.com.br/logo.png" alt="" width="40" height="40"><span><b>LocalInsta</b><small>Posta no Instagram por você</small></span><em class="selo pago">30 dias grátis</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-extrator" id="t-extrator"><img src="img/extrator/logo.png" alt="" width="40" height="40"><span><b>Extrator de Empresas</b><small>Lista de clientes do Google Maps</small></span><em class="selo gratis">Grátis</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-receita" id="t-receita"><img src="img/pesquisa-receita/logo.png" alt="" width="40" height="40"><span><b>Pesquisa Receita</b><small>28 milhões de CNPJs no seu PC</small></span><em class="selo gratis">Grátis</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-estoque" id="t-estoque"><img src="img/ponto-do-estoque/logo.png" alt="" width="40" height="40"><span><b>Ponto do Estoque</b><small>Controle de estoque online</small></span><em class="selo pago">60 dias grátis</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-negocio" id="t-negocio"><img src="img/para-o-seu-negocio/logo.png" alt="" width="40" height="40"><span><b>Para o Seu Negócio</b><small>Gestão da pequena empresa</small></span><em class="selo pago">60 dias grátis</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-light" id="t-light"><span class="logo-light" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Light Studio</b><small>Windows leve, do seu jeito</small></span><em class="selo breve">Em breve</em></button>
+          </div>
+
+          <div class="vitrine-palco">
+            <article class="produto" role="tabpanel" id="p-localinsta" aria-labelledby="t-localinsta">
+              <div class="produto-texto">
+                <h3>LocalInsta</h3>
+                <p>Escreve as legendas, escolhe os horários e publica o Feed e os Stories do seu Instagram. Enquanto você cuida do negócio, a conta continua aparecendo pra clientes novos.</p>
+                <ul>
+                  <li>Publica Feed e Stories sozinho</li>
+                  <li>Legendas escritas com IA, no jeito da sua empresa</li>
+                  <li>Roda no seu Windows, com privacidade</li>
+                  <li>30 dias grátis pra testar, sem cartão</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://localinsta.com.br/" target="_blank" rel="noopener" class="btn laranja"><i class="fas fa-download"></i> Baixar para Windows</a>
+                  <a href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener" class="btn linha"><i class="fab fa-instagram"></i> Ver no Instagram</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="https://localinsta.com.br/img/painel.webp" width="1700" height="1155" alt="Tela de automação do LocalInsta" loading="lazy">
+            </article>
+
+            <article class="produto" role="tabpanel" id="p-extrator" aria-labelledby="t-extrator" hidden>
+              <div class="produto-texto">
+                <h3>Extrator de Empresas</h3>
+                <p>Percorre o Google Maps cidade por cidade e monta uma lista de empresas com telefone, WhatsApp, Instagram, e-mail e site. Você escolhe as categorias, filtra e exporta pra prospectar.</p>
+                <ul>
+                  <li>Brasil inteiro, por cidade ou no modo aleatório</li>
+                  <li>Mais de 1.400 ramos em 18 categorias</li>
+                  <li>Acha WhatsApp, Instagram e e-mail no site e na bio</li>
+                  <li>100% gratuito, roda no seu Windows</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://github.com/QG-Digital/institucional/releases/download/extrator-v3.0.0/Instalador_ExtratorEmpresas_v3.0.0.exe" class="btn laranja"><i class="fas fa-download"></i> Baixar para Windows</a>
+                  <a href="extrator.html" class="btn linha">Como funciona</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="img/extrator/painel.webp" width="1440" height="900" alt="Painel do Extrator de Empresas coletando empresas" loading="lazy">
+            </article>
+
+            <article class="produto" role="tabpanel" id="p-receita" aria-labelledby="t-receita" hidden>
+              <div class="produto-texto">
+                <h3>Pesquisa Receita</h3>
+                <p>Baixa a base oficial de CNPJ da Receita Federal e deixa você pesquisar 28 milhões de empresas ativas no seu computador: por nome, CNPJ, palavra, atividade, cidade e data de abertura.</p>
+                <ul>
+                  <li>Base completa da Receita, atualizada com um clique</li>
+                  <li>Palavra no nome ou atividade (CNAE)</li>
+                  <li>Empresas abertas nos últimos 30 dias, telefone, e-mail e sócios</li>
+                  <li>100% gratuito, sem API, roda no seu Windows</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://github.com/QG-Digital/institucional/releases/download/pesquisa-receita-v3.1.0/Instalador_PesquisaReceita_v3.1.0.exe" class="btn laranja"><i class="fas fa-download"></i> Baixar para Windows</a>
+                  <a href="pesquisa-receita.html" class="btn linha">Como funciona</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="img/pesquisa-receita/inicio.webp" width="1338" height="737" alt="Tela inicial do Pesquisa Receita" loading="lazy">
+            </article>
+
+            <article class="produto" role="tabpanel" id="p-estoque" aria-labelledby="t-estoque" hidden>
+              <div class="produto-texto">
+                <h3>Ponto do Estoque</h3>
+                <p>Controle de estoque online. Cadastre os produtos, registre entradas e saídas e saiba na hora o que está acabando, no computador ou no celular, sem instalar nada.</p>
+                <ul>
+                  <li>Entradas, saídas, transferências e aviso de estoque baixo</li>
+                  <li>Tamanhos e cores: a grade inteira de uma vez</li>
+                  <li>Vários estoques, kits e validade, ligados como mods</li>
+                  <li>60 dias grátis, sem cartão. Depois, Pix ou cartão</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://pontodoestoque.qgdigital.workers.dev/" target="_blank" rel="noopener" class="btn laranja">Começar grátis</a>
+                  <a href="ponto-do-estoque.html" class="btn linha">Como funciona</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="img/ponto-do-estoque/painel.webp" width="1440" height="900" alt="Painel do Ponto do Estoque" loading="lazy">
+            </article>
+
+            <article class="produto" role="tabpanel" id="p-negocio" aria-labelledby="t-negocio" hidden>
+              <div class="produto-texto">
+                <h3>Para o Seu Negócio</h3>
+                <p>A gestão completa da pequena empresa: orçamento em PDF com a sua logo, quanto custa fazer cada produto, produção, compras, financeiro, equipe e estoque.</p>
+                <ul>
+                  <li>Ficha de custo que sugere o preço de venda</li>
+                  <li>Orçamento vira pedido e as parcelas entram no financeiro</li>
+                  <li>Produção, compras, RH e estoque no mesmo lugar</li>
+                  <li>60 dias grátis, sem cartão. Depois, Pix ou cartão</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://paraoseunegocio.qgdigital.workers.dev/" target="_blank" rel="noopener" class="btn laranja">Começar grátis</a>
+                  <a href="para-o-seu-negocio.html" class="btn linha">Como funciona</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="img/para-o-seu-negocio/painel.webp" width="1440" height="900" alt="Painel do Para o Seu Negócio" loading="lazy">
+            </article>
+
+            <article class="produto" role="tabpanel" id="p-light" aria-labelledby="t-light" hidden>
+              <div class="produto-texto">
+                <h3>Light Studio</h3>
+                <p>Monta um Windows 10 leve a partir da ISO original da Microsoft. Você escolhe o que sai (propaganda, telemetria, apps que ninguém usa), o que volta instalado e faz o backup do PC antes de formatar.</p>
+                <ul>
+                  <li>Três perfis prontos: Lite, Recomendado e Light</li>
+                  <li>Nota de 1 a 5 estrelas pro seu hardware</li>
+                  <li>Backup de projetos, saves e mods em outro HD</li>
+                  <li>Gratuito e de código aberto</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener" class="btn laranja"><i class="fab fa-github"></i> Acompanhar no GitHub</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="img/light-studio/leveza.png" width="1280" height="800" alt="Tela Leveza do Light Studio" loading="lazy">
+            </article>
           </div>
         </div>
       </div>
-    <div class="wave to-off" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
+      <div class="ondas" data-para="mar"></div>
     </section>
 
-    <!-- Produtos -->
-    <section class="apps has-wave" id="produtos">
-      <div class="container">
-        <div class="section-heading fade-up">
-          <div class="section-label">Produtos digitais</div>
-          <h2>Produtos feitos para o seu dia a dia</h2>
-          <p>Cada produto da QG.Digital resolve uma tarefa de verdade do seu negócio. O LocalInsta, o Extrator de Empresas, o Pesquisa Receita, o Ponto do Estoque e o Para o Seu Negócio já estão no ar.</p>
+    <!-- ======================= a QG ======================= -->
+    <section class="sobre mar" id="sobre">
+      <div class="faixa sobre-grade">
+        <div>
+          <h2>Uma empresa de software feita por uma pessoa.</h2>
+          <p class="grande">A QG Digital começou em 2020, resolvendo problemas do dia a dia, como dividir contas. Cresceu pra programas que qualquer pessoa consegue usar.</p>
+          <p>Hoje o principal é o LocalInsta. O Extrator de Empresas e o Pesquisa Receita são de graça, e o Ponto do Estoque e o Para o Seu Negócio rodam online.</p>
         </div>
-
-        <article class="li-card fade-up">
-          <div>
-            <div class="li-brand">
-              <img src="https://localinsta.com.br/logo.png" width="64" height="64" alt="Ícone do LocalInsta">
-              <div>
-                <h3>Local<b>Insta</b></h3>
-                <span class="li-tag">Produto principal · No ar</span>
-              </div>
-            </div>
-            <p>O LocalInsta escreve as legendas, escolhe os horários e publica o seu Feed e os Stories no Instagram. Enquanto você cuida do negócio, a sua conta continua aparecendo para novos clientes.</p>
-            <ul class="li-list">
-              <li><i class="fas fa-check"></i> Publica Feed e Stories automaticamente</li>
-              <li><i class="fas fa-check"></i> Legendas escritas com IA, no jeito da sua empresa</li>
-              <li><i class="fas fa-check"></i> Roda no seu computador com Windows, com privacidade</li>
-              <li><i class="fas fa-check"></i> 30 dias grátis para testar, sem cartão</li>
-            </ul>
-            <div class="li-ctas">
-              <a href="https://localinsta.com.br/" target="_blank" rel="noopener" class="btn btn-li"><i class="fas fa-download"></i> Baixar para Windows</a>
-              <a href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener" class="btn btn-li-ghost"><i class="fab fa-instagram"></i> Instagram</a>
-            </div>
-          </div>
-          <div class="li-shot">
-            <img src="https://localinsta.com.br/img/painel.webp" width="1700" height="1155" alt="Tela de Automação do LocalInsta" loading="lazy">
-          </div>
-        </article>
-
-        <article class="li-card ex-card fade-up">
-          <div>
-            <div class="li-brand">
-              <img src="img/extrator/logo.png" width="64" height="64" alt="Ícone do Extrator de Empresas">
-              <div>
-                <h3>Extrator de <b>Empresas</b></h3>
-                <span class="li-tag">Novo · Grátis</span>
-              </div>
-            </div>
-            <p>O Extrator percorre o Google Maps cidade por cidade e monta uma lista de empresas com telefone, WhatsApp, Instagram, e-mail e site. Você escolhe as categorias, filtra e exporta para prospectar clientes.</p>
-            <ul class="li-list">
-              <li><i class="fas fa-check"></i> Brasil inteiro, por cidade ou no modo aleatório</li>
-              <li><i class="fas fa-check"></i> Mais de 1.400 ramos em 18 categorias de negócio</li>
-              <li><i class="fas fa-check"></i> Acha WhatsApp, Instagram e e-mail no site e na bio</li>
-              <li><i class="fas fa-check"></i> 100% gratuito, roda no seu Windows</li>
-            </ul>
-            <div class="li-ctas">
-              <a href="https://github.com/QG-Digital/institucional/releases/download/extrator-v3.0.0/Instalador_ExtratorEmpresas_v3.0.0.exe" class="btn btn-li"><i class="fas fa-download"></i> Baixar para Windows</a>
-              <a href="extrator.html" class="btn btn-li-ghost"><i class="fas fa-circle-play"></i> Como funciona</a>
-            </div>
-          </div>
-          <div class="li-shot">
-            <picture><source media="(max-width:600px)" srcset="img/extrator/painel_mobile.webp" width="766" height="570"><img src="img/extrator/painel.webp" width="1440" height="900" alt="Painel do Extrator de Empresas coletando empresas" loading="lazy"></picture>
-          </div>
-        </article>
-        <article class="li-card ex-card fade-up">
-          <div>
-            <div class="li-brand">
-              <img src="img/pesquisa-receita/logo.png" width="64" height="64" alt="Ícone do Pesquisa Receita">
-              <div>
-                <h3>Pesquisa <b>Receita</b></h3>
-                <span class="li-tag">Novo · Grátis</span>
-              </div>
-            </div>
-            <p>O Pesquisa Receita baixa a base oficial de CNPJ da Receita Federal e deixa você pesquisar 28 milhões de empresas ativas no seu computador: por nome, CNPJ, palavra-chave, atividade, cidade e data de abertura.</p>
-            <ul class="li-list">
-              <li><i class="fas fa-check"></i> Base completa da Receita, atualizada com um clique</li>
-              <li><i class="fas fa-check"></i> Palavra no nome <b>ou</b> atividade (CNAE), do jeito que você precisa</li>
-              <li><i class="fas fa-check"></i> Empresas abertas nos últimos 30 dias, telefone, e-mail e sócios</li>
-              <li><i class="fas fa-check"></i> 100% gratuito, sem API, roda no seu Windows</li>
-            </ul>
-            <div class="li-ctas">
-              <a href="https://github.com/QG-Digital/institucional/releases/download/pesquisa-receita-v3.1.0/Instalador_PesquisaReceita_v3.1.0.exe" class="btn btn-li"><i class="fas fa-download"></i> Baixar para Windows</a>
-              <a href="pesquisa-receita.html" class="btn btn-li-ghost"><i class="fas fa-circle-play"></i> Como funciona</a>
-            </div>
-          </div>
-          <div class="li-shot">
-            <img src="img/pesquisa-receita/inicio.webp" width="1338" height="737" alt="Tela inicial do Pesquisa Receita" loading="lazy">
-          </div>
-        </article>
-        <article class="li-card ex-card fade-up">
-          <div>
-            <div class="li-brand">
-              <img src="img/ponto-do-estoque/logo.png" width="64" height="64" alt="Ícone do Ponto do Estoque">
-              <div>
-                <h3>Ponto do <b>Estoque</b></h3>
-                <span class="li-tag">Novo · 60 dias grátis</span>
-              </div>
-            </div>
-            <p>O Ponto do Estoque é um sistema de controle de estoque online. Cadastre os produtos, registre entradas e saídas e saiba na hora o que está acabando, no computador ou no celular, sem instalar nada.</p>
-            <ul class="li-list">
-              <li><i class="fas fa-check"></i> Entradas, saídas, transferências e avisos de estoque baixo</li>
-              <li><i class="fas fa-check"></i> Tamanhos e cores: cadastre a grade inteira de uma vez</li>
-              <li><i class="fas fa-check"></i> Vários estoques, kits, validade e mais, ligados como mods</li>
-              <li><i class="fas fa-check"></i> 60 dias grátis, sem cartão. Depois, Pix ou cartão</li>
-            </ul>
-            <div class="li-ctas">
-              <a href="https://pontodoestoque.qgdigital.workers.dev/" target="_blank" rel="noopener" class="btn btn-li"><i class="fas fa-arrow-right"></i> Começar grátis</a>
-              <a href="ponto-do-estoque.html" class="btn btn-li-ghost"><i class="fas fa-circle-play"></i> Como funciona</a>
-            </div>
-          </div>
-          <div class="li-shot">
-            <picture><source media="(max-width:600px)" srcset="img/ponto-do-estoque/painel_mobile.webp" width="780" height="1200"><img src="img/ponto-do-estoque/painel.webp" width="1440" height="900" alt="Dashboard do Ponto do Estoque" loading="lazy"></picture>
-          </div>
-        </article>
-        <article class="li-card ex-card psn-card fade-up">
-          <div>
-            <div class="li-brand">
-              <img src="img/para-o-seu-negocio/logo.png" width="64" height="64" alt="Ícone do Para o Seu Negócio">
-              <div>
-                <h3>Para o Seu <b>Negócio</b></h3>
-                <span class="li-tag">Novo · 60 dias grátis</span>
-              </div>
-            </div>
-            <p>O Para o Seu Negócio é a gestão completa da pequena empresa: orçamento em PDF com a sua logo, quanto custa fazer cada produto, produção, compras, financeiro, equipe e estoque. Feito para fábrica, oficina, distribuidora e para quem está começando.</p>
-            <ul class="li-list">
-              <li><i class="fas fa-check"></i> Ficha de custo que sugere o preço de venda</li>
-              <li><i class="fas fa-check"></i> Orçamento vira pedido e as parcelas entram no financeiro</li>
-              <li><i class="fas fa-check"></i> Produção, compras, RH e estoque no mesmo lugar</li>
-              <li><i class="fas fa-check"></i> 60 dias grátis, sem cartão. Depois, Pix ou cartão</li>
-            </ul>
-            <div class="li-ctas">
-              <a href="https://paraoseunegocio.qgdigital.workers.dev/" target="_blank" rel="noopener" class="btn btn-li"><i class="fas fa-arrow-right"></i> Começar grátis</a>
-              <a href="para-o-seu-negocio.html" class="btn btn-li-ghost"><i class="fas fa-circle-play"></i> Como funciona</a>
-            </div>
-          </div>
-          <div class="li-shot">
-            <picture><source media="(max-width:600px)" srcset="img/para-o-seu-negocio/painel_mobile.webp" width="780" height="1200"><img src="img/para-o-seu-negocio/painel.webp" width="1440" height="900" alt="Painel do Para o Seu Negócio" loading="lazy"></picture>
-          </div>
-        </article>
+        <ul class="principios">
+          <li><i class="fas fa-bolt"></i><div><b>Direto ao ponto</b><p>Tutorial no primeiro uso e manual, pra começar sem complicação.</p></div></li>
+          <li><i class="fas fa-lock"></i><div><b>No seu computador</b><p>Os programas de Windows rodam na sua máquina e os seus dados ficam com você.</p></div></li>
+          <li><i class="fab fa-whatsapp"></i><div><b>Atendimento direto</b><p>Dúvida e suporte pelo WhatsApp, falando com quem desenvolve.</p></div></li>
+        </ul>
       </div>
-      <div class="wave to-dark" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
     </section>
 
-
-    <!-- Sobre -->
-    <section class="sobre has-wave" id="sobre">
-      <div class="container">
-        <div class="sobre-grid">
-          <div class="sobre-texto fade-up">
-            <div class="section-label">A QG Digital</div>
-            <h2>O que é a QG Digital?</h2>
-            <p>A QG Digital é uma empresa de tecnologia que desenvolve softwares. Ela é feita por uma pessoa só e começou em 2020.</p>
-            <p>Tudo nasceu de problemas do dia a dia, como dividir contas, e cresceu para produtos que qualquer pessoa consegue usar. Hoje, o principal é o LocalInsta. O Extrator de Empresas e o Pesquisa Receita chegaram de graça.</p>
-            <a href="#fundador" class="btn btn-primary">Conheça quem faz <i class="fas fa-arrow-right"></i></a>
-          </div>
-          <div class="pilares-grid pilares-col">
-            <div class="pilar fade-up">
-              <div class="pilar-icon"><i class="fas fa-wand-magic-sparkles"></i></div>
-              <h3>Direto ao ponto</h3>
-              <p>Produtos simples, com tutorial no primeiro uso e manual, para você começar sem complicação.</p>
-            </div>
-            <div class="pilar fade-up">
-              <div class="pilar-icon"><i class="fas fa-shield-halved"></i></div>
-              <h3>No seu computador</h3>
-              <p>Os programas rodam na sua máquina, e os seus dados ficam com você.</p>
-            </div>
-            <div class="pilar fade-up">
-              <div class="pilar-icon"><i class="fab fa-whatsapp"></i></div>
-              <h3>Atendimento direto</h3>
-              <p>Dúvidas e suporte pelo WhatsApp, falando com quem desenvolve.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="wave to-white" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
-    </section>
-
-    <!-- Fundador -->
-    <section class="fundador has-wave" id="fundador">
-      <div class="container">
-        <div class="section-heading fade-up">
-          <div class="section-label">Fundador</div>
-          <h2>Quem está por trás da QG Digital</h2>
-        </div>
-        <div class="fundador-card fade-up">
-          <img class="fundador-avatar" src="https://qg-digital.github.io/portifolio-felipe/assets/profile-nwMFlJck.jpg" width="150" height="150" alt="Felipe dos Santos Indejejczak, fundador da QG Digital" style="object-fit:cover;object-position:center 25%">
-          <div class="fundador-info">
-            <h3>Felipe dos Santos Indejejczak</h3>
-            <span class="fundador-role">Fundador e desenvolvedor</span>
-            <p>Felipe criou a QG Digital em 2020 e desenvolve cada produto sozinho, do código ao atendimento. Começou com planilhas de Excel e hoje cria aplicativos usados por centenas de pessoas. Gosta de tecnologia, automação e de soluções simples que resolvem um problema de verdade.</p>
-            <p>Quer ver outros projetos dele? Tem mais no portfólio.</p>
-            <div class="li-ctas">
-              <a href="https://qg-digital.github.io/portifolio-felipe/" target="_blank" rel="noopener" class="btn btn-primary"><i class="fas fa-briefcase"></i> Ver o portfólio</a>
-              <a href="https://github.com/QG-Digital" target="_blank" rel="noopener" class="btn btn-secondary btn-dark-text"><i class="fab fa-github"></i> GitHub</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="wave to-dark" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
-    </section>
-
-    <!-- Trajetória -->
-    <section class="trajetoria has-wave" id="trajetoria">
-      <div class="container">
-        <div class="section-heading fade-up">
-          <div class="section-label">Trajetória</div>
-          <h2>Como a QG Digital chegou até aqui</h2>
+    <!-- ======================= trajetória ======================= -->
+    <section class="trajetoria mar" id="trajetoria">
+      <div class="faixa">
+        <div class="titulo-secao claro">
+          <h2>Da planilha ao programa.</h2>
           <p>Uma história curta, que ainda está sendo escrita.</p>
         </div>
-        <ol class="timeline">
-          <li class="tl-item fade-up">
-            <span class="tl-year">2020</span>
-            <div class="tl-body"><h3>O começo</h3><p>Tudo começa no Excel, com Felipe montando planilhas básicas.</p></div>
-          </li>
-          <li class="tl-item fade-up">
-            <span class="tl-year">Dados</span>
-            <div class="tl-body"><h3>Das planilhas aos painéis</h3><p>Ele descobre o VBA e o Power Query, e depois o Power BI, que permitia criar gráficos. Aí começa a fazer gráficos e serviços para outras empresas.</p></div>
-          </li>
-          <li class="tl-item fade-up">
-            <span class="tl-year">Apps</span>
-            <div class="tl-body"><h3>Nascem os aplicativos</h3><p>Desse trabalho vão surgindo aplicativos novos, como o Divisor de Contas.</p></div>
-          </li>
-          <li class="tl-item fade-up">
-            <span class="tl-year">IA</span>
-            <div class="tl-body"><h3>A era da IA</h3><p>Com a chegada do GPT, Felipe passa a estudar direto com IA tecnologias que não conhecia, como C++, C#, Python e Node.</p></div>
-          </li>
-          <li class="tl-item fade-up">
-            <span class="tl-year">Hoje</span>
-            <div class="tl-body"><h3>LocalInsta no ar</h3><p>Um dos principais aplicativos rodando, com mais de 400 usuários ativos.</p></div>
-          </li>
-          <li class="tl-item fade-up">
-            <span class="tl-year">2026</span>
-            <div class="tl-body"><h3>Extrator de Empresas no ar</h3><p>Gratuito: encontra empresas por cidade e categoria no Google Maps e monta listas prontas para prospectar.</p></div>
-          </li>
+      </div>
+      <div class="linha-tempo" id="linhaTempo">
+        <div class="trilho">
+        <svg class="linha-onda" viewBox="0 0 1200 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0,53.0 L20,43.7 L40,35.4 L60,28.7 L80,24.5 L100,23.0 L120,24.5 L140,28.7 L160,35.4 L180,43.7 L200,53.0 L220,62.3 L240,70.6 L260,77.3 L280,81.5 L300,83.0 L320,81.5 L340,77.3 L360,70.6 L380,62.3 L400,53.0 L420,43.7 L440,35.4 L460,28.7 L480,24.5 L500,23.0 L520,24.5 L540,28.7 L560,35.4 L580,43.7 L600,53.0 L620,62.3 L640,70.6 L660,77.3 L680,81.5 L700,83.0 L720,81.5 L740,77.3 L760,70.6 L780,62.3 L800,53.0 L820,43.7 L840,35.4 L860,28.7 L880,24.5 L900,23.0 L920,24.5 L940,28.7 L960,35.4 L980,43.7 L1000,53.0 L1020,62.3 L1040,70.6 L1060,77.3 L1080,81.5 L1100,83.0 L1120,81.5 L1140,77.3 L1160,70.6 L1180,62.3 L1200,53.0"/></svg>
+        <ol>
+          <li><b>2020</b><h3>O começo</h3><p>Tudo começa no Excel, com planilhas básicas.</p></li>
+          <li><b>Dados</b><h3>Das planilhas aos painéis</h3><p>VBA, Power Query e Power BI: gráficos e serviços pra outras empresas.</p></li>
+          <li><b>Apps</b><h3>Nascem os aplicativos</h3><p>Desse trabalho surgem programas como o Divisor de Contas.</p></li>
+          <li><b>IA</b><h3>A era da IA</h3><p>Com o GPT, o estudo vai pra C#, Python e Node.</p></li>
+          <li><b>Hoje</b><h3>LocalInsta no ar</h3><p>Mais de 400 pessoas usando todo dia.</p></li>
+          <li><b>2026</b><h3>Cinco produtos</h3><p>Extrator, Pesquisa Receita, Ponto do Estoque e Para o Seu Negócio.</p></li>
         </ol>
+        </div>
       </div>
-      <div class="wave to-off" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
+      <div class="ondas" data-para="nevoa"></div>
     </section>
 
-    <!-- Dúvidas -->
-    <section class="faq has-wave" id="duvidas">
-      <div class="container">
-        <div class="section-heading fade-up">
-          <div class="section-label">Dúvidas Frequentes</div>
-          <h2>Perguntas &amp; Respostas</h2>
-        </div>
-        <div class="faq-list">
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>O LocalInsta pede cartão para testar?</span>
-              <i class="fas fa-chevron-down"></i>
-            </button>
-            <div class="faq-answer"><div class="faq-answer-inner">Não. O teste grátis dura 30 dias e não pede cartão.</div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>Funciona no Mac ou no celular?</span>
-              <i class="fas fa-chevron-down"></i>
-            </button>
-            <div class="faq-answer"><div class="faq-answer-inner">Hoje o LocalInsta roda somente em computador com Windows.</div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>Como faço para cancelar?</span>
-              <i class="fas fa-chevron-down"></i>
-            </button>
-            <div class="faq-answer"><div class="faq-answer-inner">É só não renovar o pagamento. Não precisa pedir cancelamento.</div></div>
-          </div>
-          <div class="faq-item">
-            <button class="faq-question">
-              <span>O Extrator de Empresas é pago?</span>
-              <i class="fas fa-chevron-down"></i>
-            </button>
-            <div class="faq-answer"><div class="faq-answer-inner">Não. O Extrator de Empresas é gratuito para todo mundo. Se ele te ajudar, você pode apoiar a QG.Digital com uma doação a partir de R$ 10, direto no aplicativo. <a href="extrator.html" style="color:var(--secondary);font-weight:600">Saiba mais</a>.</div></div>
+    <!-- ======================= fundador ======================= -->
+    <section class="fundador nevoa" id="fundador">
+      <div class="faixa fundador-grade">
+        <img class="foto" src="https://qg-digital.github.io/portifolio-felipe/assets/profile-nwMFlJck.jpg" alt="Felipe Indejejczak" width="320" height="320" loading="lazy">
+        <div>
+          <h2>Felipe dos Santos Indejejczak</h2>
+          <p class="cargo">Fundador e desenvolvedor</p>
+          <p>Felipe criou a QG Digital em 2020 e faz cada produto sozinho, do código ao atendimento. Começou com planilhas de Excel e hoje cria aplicativos usados por centenas de pessoas. Gosta de automação e de soluções simples que resolvem um problema de verdade.</p>
+          <div class="botoes">
+            <a href="https://qg-digital.github.io/portifolio-felipe/" target="_blank" rel="noopener" class="btn linha">Ver o portfólio</a>
+            <a href="https://github.com/QG-Digital" target="_blank" rel="noopener" class="btn linha"><i class="fab fa-github"></i> GitHub</a>
           </div>
         </div>
       </div>
-      <div class="wave to-white" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
     </section>
 
-    <!-- Contato -->
-    <section class="contato has-wave" id="contato">
-      <div class="container">
-        <div class="contato-grid">
-          <div class="contato-info fade-up">
-            <div class="section-label">Fale Conosco</div>
-            <h2>Vamos conversar?</h2>
-            <p>A forma mais rápida de falar com a QG.Digital é pelo WhatsApp. Tire dúvidas sobre o LocalInsta ou pergunte sobre os próximos produtos.</p>
-            <div class="contato-items">
-              <div class="contato-item">
-                <div class="contato-item-icon" style="background:rgba(37,211,102,0.1);color:var(--accent-dark)"><i class="fab fa-whatsapp"></i></div>
-                <div class="contato-item-info"><strong>WhatsApp (preferencial)</strong><a href="https://wa.me/554396975141" target="_blank" rel="noopener">(43) 9697-5141</a></div>
-              </div>
-              <div class="contato-item">
-                <div class="contato-item-icon" style="background:rgba(250,135,0,0.1);color:var(--secondary-dark)"><i class="fas fa-envelope"></i></div>
-                <div class="contato-item-info"><strong>E-mail</strong><a href="mailto:atendimento.qgdigital@gmail.com">atendimento.qgdigital@gmail.com</a></div>
-              </div>
-              <div class="contato-item">
-                <div class="contato-item-icon" style="background:rgba(13,27,62,0.08);color:var(--primary)"><i class="fas fa-map-marker-alt"></i></div>
-                <div class="contato-item-info"><strong>Localização</strong><span>Londrina, Paraná — Brasil</span></div>
-              </div>
-              <div class="contato-item">
-                <div class="contato-item-icon" style="background:rgba(200,50,200,0.1);color:#a030a0"><i class="fab fa-instagram"></i></div>
-                <div class="contato-item-info"><strong>Instagram</strong><a href="https://www.instagram.com/quebra_galho.digital/" target="_blank" rel="noopener">@quebra_galho.digital</a></div>
-              </div>
-            </div>
-          </div>
-          <div class="contato-cta fade-up">
-            <h3>Prefere falar agora?</h3>
-            <p>Mande uma mensagem e a gente responde pelo WhatsApp.</p>
-            <a href="https://wa.me/554396975141?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20QG.Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener" class="btn btn-wpp btn-lg"><i class="fab fa-whatsapp"></i> Chamar no WhatsApp</a>
-          </div>
+    <!-- ======================= dúvidas ======================= -->
+    <section class="duvidas nevoa" id="duvidas">
+      <div class="faixa duvidas-grade">
+        <h2>Perguntas que sempre chegam.</h2>
+        <div class="faq">
+          <details><summary>O LocalInsta pede cartão pra testar?</summary><p>Não. O teste grátis dura 30 dias e não pede cartão.</p></details>
+          <details><summary>Funciona no Mac ou no celular?</summary><p>O LocalInsta, o Extrator e o Pesquisa Receita rodam em computador com Windows. O Ponto do Estoque e o Para o Seu Negócio abrem no navegador, inclusive no celular.</p></details>
+          <details><summary>Como faço pra cancelar?</summary><p>É só não renovar o pagamento. Não precisa pedir cancelamento.</p></details>
+          <details><summary>O Extrator de Empresas é pago?</summary><p>Não, é gratuito pra todo mundo. Se ele te ajudar, dá pra apoiar a QG.Digital com uma doação a partir de R$ 10, direto no aplicativo. <a href="extrator.html">Saiba mais</a>.</p></details>
         </div>
       </div>
-      <div class="wave to-footer" aria-hidden="true"><svg class="wave-back" viewBox="0 0 2880 100" preserveAspectRatio="none"><path d="M0,45 C240,95 480,-5 720,45 C960,95 1200,-5 1440,45 C1680,95 1920,-5 2160,45 C2400,95 2640,-5 2880,45 L2880,100 L0,100Z"/></svg><svg class="wave-front" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,60 C180,10 360,100 720,55 C1080,10 1260,90 1440,50 L1440,100 L0,100Z"/></svg></div>
+      <div class="ondas" data-para="laranja"></div>
     </section>
 
+    <!-- ======================= contato ======================= -->
+    <section class="contato laranja-bg" id="contato">
+      <div class="faixa contato-grade">
+        <div>
+          <h2>Bora conversar?</h2>
+          <p>O jeito mais rápido é o WhatsApp. Tire dúvidas sobre os programas ou pergunte o que vem por aí.</p>
+          <a class="btn escuro grande" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20QG.Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> (43) 9697-5141</a>
+        </div>
+        <dl class="contatos">
+          <div><dt>E-mail</dt><dd><a href="mailto:atendimento.qgdigital@gmail.com">atendimento.qgdigital@gmail.com</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/quebra_galho.digital/" target="_blank" rel="noopener">@quebra_galho.digital</a></dd></div>
+          <div><dt>Onde</dt><dd>Londrina, Paraná</dd></div>
+        </dl>
+      </div>
+      <div class="ondas" data-para="mar"></div>
+    </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#topo" class="logo">QG<span>.</span>Digital</a>
-          <p>Produtos digitais que automatizam o dia a dia de quem tem um negócio. Feito em Londrina, Paraná.</p>
-          <div class="footer-social">
-            <a href="https://www.instagram.com/quebra_galho.digital/" target="_blank" rel="noopener" title="Instagram"><i class="fab fa-instagram"></i></a>
-            <a href="https://wa.me/554396975141" target="_blank" rel="noopener" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-            <a href="https://github.com/QG-Digital" target="_blank" rel="noopener" title="GitHub"><i class="fab fa-github"></i></a>
-          </div>
-        </div>
-        <div class="footer-col">
-          <h4>Produtos</h4>
-          <ul>
-            <li><a href="https://localinsta.com.br/" target="_blank" rel="noopener">LocalInsta</a></li>
-            <li><a href="extrator.html">Extrator de Empresas</a></li>
-            <li><a href="pesquisa-receita.html">Pesquisa Receita</a></li>
-            <li><a href="ponto-do-estoque.html">Ponto do Estoque</a></li>
-            <li><a href="para-o-seu-negocio.html">Para o Seu Negócio</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>LocalInsta</h4>
-          <ul>
-            <li><a href="https://localinsta.com.br/privacidade.html" target="_blank" rel="noopener">Privacidade</a></li>
-            <li><a href="https://localinsta.com.br/termos.html" target="_blank" rel="noopener">Termos de uso</a></li>
-            <li><a href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener">Instagram</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Empresa</h4>
-          <ul>
-            <li><a href="#sobre">A QG Digital</a></li>
-            <li><a href="#fundador">Fundador</a></li>
-            <li><a href="#trajetoria">Trajetória</a></li>
-            <li><a href="#duvidas">Dúvidas</a></li>
-            <li><a href="#contato">Contato</a></li>
-          </ul>
-        </div>
+  <footer class="rodape mar">
+    <div class="faixa rodape-grade">
+      <div>
+        <a href="#topo" class="marca"><img src="img/qg-logo-branca.png" alt="QG.Digital" width="84" height="70"></a>
+        <p>Produtos digitais que automatizam o dia a dia de quem tem um negócio.</p>
       </div>
-      <div class="footer-bottom">
-        <p>© 2026 QG.Digital — CNPJ 60.291.431/0001-86 — Londrina, Paraná. Todos os direitos reservados.</p>
-        <a href="https://wa.me/554396975141" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> (43) 9697-5141</a>
-      </div>
+      <nav aria-label="Produtos"><h4>Produtos</h4><a href="https://localinsta.com.br/" target="_blank" rel="noopener">LocalInsta</a><a href="extrator.html">Extrator de Empresas</a><a href="pesquisa-receita.html">Pesquisa Receita</a><a href="ponto-do-estoque.html">Ponto do Estoque</a><a href="para-o-seu-negocio.html">Para o Seu Negócio</a></nav>
+      <nav aria-label="LocalInsta"><h4>LocalInsta</h4><a href="https://localinsta.com.br/privacidade.html" target="_blank" rel="noopener">Privacidade</a><a href="https://localinsta.com.br/termos.html" target="_blank" rel="noopener">Termos de uso</a><a href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener">Instagram</a></nav>
+      <nav aria-label="Empresa"><h4>Empresa</h4><a href="#sobre">A QG Digital</a><a href="#fundador">Fundador</a><a href="#trajetoria">Trajetória</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
     </div>
+    <p class="faixa legal">© 2026 QG.Digital, CNPJ 60.291.431/0001-86, Londrina, Paraná.</p>
   </footer>
 
-  <!-- Float WhatsApp Button -->
-  <a href="https://wa.me/554396975141?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais!" target="_blank" rel="noopener" class="float-wpp" title="Falar no WhatsApp">
-    <i class="fab fa-whatsapp"></i>
-  </a>
-
-  <script src="js/script.js"></script>
+  <script src="js/novo.js"></script>
 </body>
 </html>
