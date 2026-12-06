@@ -277,3 +277,53 @@ section:has(> .ondas) { padding-bottom: 150px !important; }
 .btn.desligado.btn-iso[aria-disabled="true"] { opacity: 1; }
 .mais { margin-top: 14px; font-size: 15px; }
 .mais a { color: var(--laranja-escuro); font-weight: 600; }
+
+/* ---------- página: como gerar a sua ISO ---------- */
+.guia-topo { padding: 130px 0 0; }
+.voltar { color: var(--laranja-claro); text-decoration: none; font-weight: 600; font-size: 15px; display: inline-flex; gap: 8px; align-items: center; }
+.voltar:hover { text-decoration: underline; }
+.guia-topo h1 { font-size: clamp(34px, 4.4vw, 54px); font-weight: 800; margin-top: 16px; max-width: 16em; }
+.guia-sub { font-size: 19px; margin-top: 16px; max-width: 40em; }
+.guia-resumo { list-style: none; display: flex; flex-wrap: wrap; gap: 10px 26px; margin-top: 24px; color: #fff; font-weight: 500; }
+.guia-resumo i { color: var(--laranja-claro); margin-right: 6px; }
+.guia { padding: 70px 0 30px; }
+.guia-grade { display: grid; grid-template-columns: 320px 1fr; gap: 48px; align-items: start; }
+.guia-precisa { position: sticky; top: 100px; background: var(--branco); border-radius: 18px; padding: 24px; box-shadow: 0 1px 0 var(--linha), 0 16px 40px rgba(13, 27, 62, .08); }
+.guia-precisa h2 { font-size: 19px; }
+.guia-precisa ul { list-style: none; margin-top: 16px; display: grid; gap: 14px; }
+.guia-precisa li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; font-size: 15px; line-height: 1.45; }
+.guia-precisa li i { color: var(--laranja-escuro); font-size: 18px; margin-top: 2px; }
+.guia-precisa li b { color: var(--tinta); }
+.nota { margin-top: 18px; padding: 14px 16px; border-radius: 12px; font-size: 14.5px; line-height: 1.5; }
+.laranja-nota { background: #fff0db; color: #5c3400; }
+.passos-guia { list-style: none; display: grid; gap: 18px; }
+.passos-guia > li { display: grid; grid-template-columns: 64px 1fr; gap: 20px; background: var(--branco); border-radius: 18px; padding: 26px 28px; box-shadow: 0 1px 0 var(--linha); scroll-margin-top: 100px; }
+.num-passo { width: 56px; height: 56px; border-radius: 16px; background: var(--mar); color: var(--laranja-claro); font-family: var(--titulo); font-size: 26px; font-weight: 800;
+  display: grid; place-items: center; }
+.passos-guia h3 { font-size: 22px; margin-top: 2px; }
+.passos-guia p { margin-top: 10px; max-width: 46em; }
+.passos-guia b { color: var(--tinta); }
+.passos-guia .btn { margin-top: 16px; }
+.dica { display: flex; gap: 10px; align-items: flex-start; background: #eef3fb; color: var(--tinta2); padding: 12px 14px; border-radius: 12px; font-size: 15px; }
+.dica i { color: var(--mar2); margin-top: 4px; }
+.dica.atencao { background: #fff0db; color: #5c3400; }
+.dica.atencao i { color: var(--laranja-escuro); }
+.lista-simples { margin: 12px 0 0 20px; display: grid; gap: 8px; }
+.lista-simples li { padding-left: 4px; }
+.perfis-guia { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+.perfis-guia div { border: 1px solid var(--linha); border-radius: 14px; padding: 14px 16px; }
+.perfis-guia div.destaque { border: 2px solid var(--laranja); background: #fff8ee; }
+.perfis-guia b { display: block; font-family: var(--titulo); font-size: 16px; }
+.perfis-guia span { display: block; margin-top: 4px; font-size: 14.5px; line-height: 1.45; }
+.guia-fim { padding: 40px 0 120px; }
+@media (max-width: 1000px) {
+  .guia-grade { grid-template-columns: 1fr; }
+  .guia-precisa { position: static; }
+  .perfis-guia { grid-template-columns: 1fr; }
+  .passos-guia > li { grid-template-columns: 1fr; padding: 22px; gap: 12px; }
+  .num-passo { width: 46px; height: 46px; font-size: 22px; }
+}
+.print { margin-top: 18px; border-radius: 14px; overflow: hidden; border: 1px solid var(--linha); box-shadow: 0 14px 36px rgba(13, 27, 62, .12); background: var(--branco); }
+.print img { width: 100%; }
+.print figcaption { padding: 10px 16px; font-size: 14.5px; color: var(--tinta2); border-top: 1px solid var(--linha); }
+.print figcaption b { color: var(--tinta); }
