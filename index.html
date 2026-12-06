@@ -96,7 +96,7 @@
             <button role="tab" aria-selected="false" aria-controls="p-receita" id="t-receita"><img src="img/pesquisa-receita/logo.png" alt="" width="40" height="40"><span><b>Pesquisa Receita</b><small>28 milhões de CNPJs no seu PC</small></span><em class="selo gratis">Grátis</em></button>
             <button role="tab" aria-selected="false" aria-controls="p-estoque" id="t-estoque"><img src="img/ponto-do-estoque/logo.png" alt="" width="40" height="40"><span><b>Ponto do Estoque</b><small>Controle de estoque online</small></span><em class="selo pago">60 dias grátis</em></button>
             <button role="tab" aria-selected="false" aria-controls="p-negocio" id="t-negocio"><img src="img/para-o-seu-negocio/logo.png" alt="" width="40" height="40"><span><b>Para o Seu Negócio</b><small>Gestão da pequena empresa</small></span><em class="selo pago">60 dias grátis</em></button>
-            <button role="tab" aria-selected="false" aria-controls="p-light" id="t-light"><span class="logo-light" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Light Studio</b><small>Windows leve, do seu jeito</small></span><em class="selo breve">Em breve</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-light" id="t-light"><span class="logo-light" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><b>Light Studio</b><small>Windows leve, do seu jeito</small></span><em class="selo aberto">Código aberto</em></button>
           </div>
 
           <div class="vitrine-palco">
@@ -198,16 +198,73 @@
                   <li>Três perfis prontos: Lite, Recomendado e Light</li>
                   <li>Nota de 1 a 5 estrelas pro seu hardware</li>
                   <li>Backup de projetos, saves e mods em outro HD</li>
-                  <li>Gratuito e de código aberto</li>
+                  <li>Gratuito e de código aberto (MIT)</li>
                 </ul>
                 <div class="botoes">
-                  <a href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener" class="btn laranja"><i class="fab fa-github"></i> Acompanhar no GitHub</a>
+                  <a href="https://github.com/QG-Digital/light-windows/releases/latest/download/LightStudio-Creator-Windows.zip" class="btn laranja"><i class="fas fa-download"></i> Download Creator</a>
+                  <a href="#light-studio" class="btn linha">Conhecer o projeto</a>
                 </div>
               </div>
               <img class="produto-tela" src="img/light-studio/leveza.png" width="1280" height="800" alt="Tela Leveza do Light Studio" loading="lazy">
             </article>
           </div>
         </div>
+      </div>
+      <div class="ondas" data-para="fundo"></div>
+    </section>
+
+    <!-- ======================= projeto Light Studio ======================= -->
+    <section class="projeto-light fundo-mar" id="light-studio">
+      <div class="faixa">
+        <div class="pl-topo">
+          <span class="logo-light grande" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <div>
+            <p class="pl-nome">Projeto Light Studio</p>
+            <h2>O Windows leve, montado por você.</h2>
+            <p class="pl-sub">Dois programas que transformam a ISO oficial do Windows 10 num sistema sem propaganda, sem telemetria e sem o que você não usa. Gratuito.</p>
+          </div>
+        </div>
+
+        <div class="aberto">
+          <i class="fab fa-github" aria-hidden="true"></i>
+          <div>
+            <b>O compilador é 100% código aberto.</b>
+            <p>Todo o código do Light Studio está no GitHub, com licença MIT: qualquer pessoa pode ler, conferir o que ele muda no Windows, gerar o próprio EXE e ajudar a melhorar.</p>
+          </div>
+          <a href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener" class="btn claro"><i class="fab fa-github"></i> Ver o código no GitHub</a>
+        </div>
+
+        <div class="pl-dupla">
+          <article class="pl-app">
+            <span class="pl-onde">No PC que você usa hoje</span>
+            <h3>Light Studio Creator</h3>
+            <p>O compilador. Dá uma nota de 1 a 5 estrelas pro seu hardware, deixa você escolher o que sai do Windows (210 itens em 3 perfis), o que volta instalado e o que vai pro backup. Depois gera a sua ISO a partir da ISO original da Microsoft.</p>
+            <ul>
+              <li>Perfis Lite, Recomendado e Light</li>
+              <li>Backup de projetos, saves e mods em outro HD</li>
+              <li>Troca Edge, Bloco de Notas e Calculadora por versões de código aberto</li>
+            </ul>
+          </article>
+          <article class="pl-app">
+            <span class="pl-onde">Dentro do Windows novo</span>
+            <h3>Light Studio</h3>
+            <p>O painel que já vem na ISO. Instala os programas que você escolheu numa pasta fora do C:, liga e desliga ajustes do Windows (e desfaz), ativa HDs escondidos e devolve o seu backup no lugar.</p>
+            <ul>
+              <li>106 programas por categoria, com um clique</li>
+              <li>Ajustes que dá pra aplicar e desfazer</li>
+              <li>Discos offline, PATH e ferramentas de manutenção</li>
+            </ul>
+          </article>
+        </div>
+
+        <figure class="pl-tela"><img src="img/light-studio/leveza.png" width="1280" height="800" alt="Tela Leveza do Light Studio Creator, com os perfis e os itens que saem do Windows" loading="lazy"></figure>
+
+        <div class="botoes pl-botoes">
+          <a href="https://github.com/QG-Digital/light-windows/releases/latest/download/LightStudio-Creator-Windows.zip" class="btn laranja grande"><i class="fas fa-download"></i> Download Creator</a>
+          <a class="btn desligado grande" aria-disabled="true" title="Em breve"><i class="fas fa-compact-disc"></i> Download ISO <small>em breve</small></a>
+          <a href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener" class="btn vazado grande"><i class="fab fa-github"></i> Repositório</a>
+        </div>
+        <p class="pl-nota">Windows 10/11 · pede administrador ao abrir · a ativação continua sendo com a sua licença do Windows.</p>
       </div>
       <div class="ondas" data-para="mar"></div>
     </section>
@@ -306,7 +363,7 @@
         <a href="#topo" class="marca"><img src="img/qg-logo-branca.png" alt="QG.Digital" width="84" height="70"></a>
         <p>Produtos digitais que automatizam o dia a dia de quem tem um negócio.</p>
       </div>
-      <nav aria-label="Produtos"><h4>Produtos</h4><a href="https://localinsta.com.br/" target="_blank" rel="noopener">LocalInsta</a><a href="extrator.html">Extrator de Empresas</a><a href="pesquisa-receita.html">Pesquisa Receita</a><a href="ponto-do-estoque.html">Ponto do Estoque</a><a href="para-o-seu-negocio.html">Para o Seu Negócio</a></nav>
+      <nav aria-label="Produtos"><h4>Produtos</h4><a href="https://localinsta.com.br/" target="_blank" rel="noopener">LocalInsta</a><a href="extrator.html">Extrator de Empresas</a><a href="pesquisa-receita.html">Pesquisa Receita</a><a href="ponto-do-estoque.html">Ponto do Estoque</a><a href="para-o-seu-negocio.html">Para o Seu Negócio</a><a href="#light-studio">Light Studio</a></nav>
       <nav aria-label="LocalInsta"><h4>LocalInsta</h4><a href="https://localinsta.com.br/privacidade.html" target="_blank" rel="noopener">Privacidade</a><a href="https://localinsta.com.br/termos.html" target="_blank" rel="noopener">Termos de uso</a><a href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener">Instagram</a></nav>
       <nav aria-label="Empresa"><h4>Empresa</h4><a href="#sobre">A QG Digital</a><a href="#fundador">Fundador</a><a href="#trajetoria">Trajetória</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
     </div>
