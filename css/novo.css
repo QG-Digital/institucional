@@ -234,3 +234,41 @@ section:has(> .ondas) { padding-bottom: 150px !important; }
   section:has(> .ondas) { padding-bottom: 110px !important; } .hero:has(> .ondas) { padding-bottom: 150px !important; }
   .hero { padding-top: 110px; } .produtos { padding-top: 80px; }
 }
+
+/* ---------- projeto Light Studio ---------- */
+.fundo-mar { background: var(--fundo-mar); color: var(--claro2); }
+.fundo-mar h2, .fundo-mar h3 { color: #fff; }
+.projeto-light { padding: 80px 0 0; }
+.selo.aberto { background: #e3f6ec; color: #11703c; }
+.pl-topo { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; max-width: 900px; }
+.logo-light.grande { width: 96px; height: 96px; border-radius: 22px; padding: 16px; gap: 7px; background: var(--mar2); }
+.logo-light.grande i { border-radius: 5px; }
+.logo-light.grande i:last-child { box-shadow: 0 0 22px rgba(250, 135, 0, .6); }
+.pl-nome { color: var(--laranja-claro); font-weight: 700; font-size: 15px; }
+.projeto-light h2 { font-size: clamp(30px, 3.6vw, 46px); letter-spacing: -.03em; margin-top: 6px; text-wrap: balance; }
+.pl-sub { margin-top: 12px; font-size: 18px; max-width: 40em; }
+.aberto { display: grid; grid-template-columns: auto 1fr auto; gap: 22px; align-items: center; margin-top: 40px; padding: 24px 28px; border-radius: 18px;
+  background: linear-gradient(90deg, rgba(37, 211, 102, .1), rgba(37, 211, 102, .03)); border: 1px solid rgba(37, 211, 102, .35); }
+.aberto > i { font-size: 44px; color: #fff; }
+.aberto b { font-family: var(--titulo); font-size: 20px; color: #fff; font-weight: 700; letter-spacing: -.02em; }
+.aberto p { margin-top: 4px; font-size: 16px; max-width: 46em; }
+.btn.claro { background: #fff; color: var(--mar); }
+.btn.claro:hover { background: #e9eef7; }
+.pl-dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
+.pl-app { padding: 26px 28px; border-radius: 18px; background: var(--mar); border: 1px solid rgba(255, 255, 255, .08); }
+.pl-onde { display: inline-block; font-size: 13px; font-weight: 700; color: var(--laranja-claro); }
+.pl-app h3 { font-size: 22px; margin-top: 6px; }
+.pl-app p { margin-top: 10px; font-size: 16px; }
+.pl-app ul { list-style: none; margin-top: 14px; display: grid; gap: 6px; }
+.pl-app li { position: relative; padding-left: 24px; font-size: 15px; color: #dfe5f1; }
+.pl-app li::before { content: ""; position: absolute; left: 2px; top: 7px; width: 11px; height: 11px; border-radius: 3px; background: var(--laranja); }
+.pl-tela { max-width: 1000px; margin: 28px auto 0; border-radius: 16px; overflow: hidden; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); border: 1px solid rgba(255, 255, 255, .08); }
+.pl-botoes { margin-top: 34px; }
+.btn.desligado { background: rgba(255, 255, 255, .06); color: rgba(255, 255, 255, .45); border-color: rgba(255, 255, 255, .12); cursor: not-allowed; }
+.btn.desligado small { font-size: 12px; font-weight: 600; background: rgba(255, 255, 255, .1); padding: 2px 8px; border-radius: 999px; margin-left: 4px; }
+.pl-nota { margin-top: 14px; font-size: 14px; color: var(--tinta3); }
+@media (max-width: 1000px) {
+  .pl-dupla, .aberto { grid-template-columns: 1fr; }
+  .pl-topo { grid-template-columns: 1fr; }
+  .logo-light.grande { width: 72px; height: 72px; padding: 12px; }
+}
