@@ -327,3 +327,11 @@ section:has(> .ondas) { padding-bottom: 150px !important; }
 .print img { width: 100%; }
 .print figcaption { padding: 10px 16px; font-size: 14.5px; color: var(--tinta2); border-top: 1px solid var(--linha); }
 .print figcaption b { color: var(--tinta); }
+
+/* ---------- afiliados ---------- */
+.afiliados { position: relative; padding: 60px 0 0; }
+.afiliados h2 { font-size: clamp(34px, 4.6vw, 58px); font-weight: 800; letter-spacing: -.03em; text-wrap: balance; }
+.afiliados p { font-size: 19px; margin: 14px 0 28px; max-width: 32em; }
+.afiliados .contatos dt { color: var(--laranja-claro); }
+.afiliados .contatos dd, .afiliados .contatos a { color: #fff; }
+.afiliados .contatos a { text-decoration-color: rgba(255, 255, 255, .45); }
