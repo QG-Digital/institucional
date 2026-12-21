@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>QG.Digital | Tecnologia que trabalha por você</title>
-  <meta name="description" content="A QG.Digital cria produtos digitais que automatizam o dia a dia de quem tem um negócio: LocalInsta, Extrator de Empresas, Pesquisa Receita, Ponto do Estoque e Para o Seu Negócio. Londrina, PR.">
+  <meta name="description" content="A QG.Digital cria produtos digitais que automatizam o dia a dia de quem tem um negócio: LocalInsta, CORA CRM, Extrator de Empresas, Pesquisa Receita, Ponto do Estoque e Para o Seu Negócio. Londrina, PR.">
   <link rel="canonical" href="https://felqgdigital.com.br/">
   <meta property="og:title" content="QG.Digital | Tecnologia que trabalha por você">
   <meta property="og:description" content="Produtos digitais que automatizam o dia a dia de quem tem um negócio.">
@@ -45,8 +45,9 @@
     window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
     gtag('js',new Date());gtag('config','G-907HZXWV6Z');
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
-    var app=/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
-    if(app)gtag('event',app==='whatsapp'?'contato_whatsapp':'generate_lead',{app_name:app,link_url:h});},true);
+    var app=/cora-crm\/releases/.test(h)?'cora_crm':/light-windows\/releases/.test(h)?'light_studio':/extrator-v|ExtratorEmpresas/.test(h)?'extrator':/pesquisa-receita-v|PesquisaReceita/.test(h)?'pesquisa_receita':/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
+    if(!app)return;var baixou=/\/releases\/(latest\/)?download\//.test(h);
+    gtag('event',app==='whatsapp'?'contato_whatsapp':baixou?'baixou_app':'generate_lead',{app_name:app,link_url:h,pagina:location.pathname});},true);
   </script>
 </head>
 <body id="topo">
@@ -66,7 +67,6 @@
         <a href="#trajetoria">Trajetória</a>
         <a href="#fundador">Fundador</a>
         <a href="#duvidas">Dúvidas</a>
-        <a href="#afiliados">Afiliados</a>
       </nav>
       <a class="zap" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20aplicativos%20da%20QG.Digital" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>Falar no WhatsApp</span></a>
       <button class="menu" id="menu" aria-label="Abrir o menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
@@ -101,13 +101,14 @@
     <section class="produtos nevoa" id="produtos">
       <div class="faixa">
         <div class="titulo-secao">
-          <h2>Seis programas, cada um resolve uma tarefa.</h2>
+          <h2>Sete programas, cada um resolve uma tarefa.</h2>
           <p>Escolha um pra ver como funciona. Os que rodam no Windows você baixa e usa; os online abrem no navegador, no computador ou no celular.</p>
         </div>
 
         <div class="vitrine" id="vitrine">
           <div class="vitrine-lista" role="tablist" aria-label="Produtos">
             <button role="tab" aria-selected="true" aria-controls="p-localinsta" id="t-localinsta"><img src="https://localinsta.com.br/logo.png" alt="" width="40" height="40"><span><b>LocalInsta</b><small>Posta no Instagram por você</small></span><em class="selo pago">30 dias grátis</em></button>
+            <button role="tab" aria-selected="false" aria-controls="p-cora" id="t-cora"><img src="img/cora-crm/logo.png" alt="" width="40" height="40"><span><b>CORA CRM</b><small>WhatsApp com CRM de vendas</small></span><em class="selo gratis">Grátis</em></button>
             <button role="tab" aria-selected="false" aria-controls="p-extrator" id="t-extrator"><img src="img/extrator/logo.png" alt="" width="40" height="40"><span><b>Extrator de Empresas</b><small>Lista de clientes do Google Maps</small></span><em class="selo gratis">Grátis</em></button>
             <button role="tab" aria-selected="false" aria-controls="p-receita" id="t-receita"><img src="img/pesquisa-receita/logo.png" alt="" width="40" height="40"><span><b>Pesquisa Receita</b><small>28 milhões de CNPJs no seu PC</small></span><em class="selo gratis">Grátis</em></button>
             <button role="tab" aria-selected="false" aria-controls="p-estoque" id="t-estoque"><img src="img/ponto-do-estoque/logo.png" alt="" width="40" height="40"><span><b>Ponto do Estoque</b><small>Controle de estoque online</small></span><em class="selo pago">60 dias grátis</em></button>
@@ -132,6 +133,25 @@
                 </div>
               </div>
               <img class="produto-tela" src="https://localinsta.com.br/img/painel.webp" width="1700" height="1155" alt="Tela de automação do LocalInsta" loading="lazy">
+            </article>
+
+            <article class="produto" role="tabpanel" id="p-cora" aria-labelledby="t-cora" hidden>
+              <div class="produto-texto">
+                <h3>CORA CRM</h3>
+                <p>O WhatsApp do computador com a ficha do cliente do lado de cada conversa. Funil de vendas, produtos e pedido em PDF que vai direto pro cliente, sem trocar de programa.</p>
+                <ul>
+                  <li>Status Ativo, Inativo ou Bloqueado que pinta a conversa</li>
+                  <li>Vários CNPJs, códigos, ocorrências e anotações por cliente</li>
+                  <li>Relatório e exportação pra Excel e Power BI</li>
+                  <li>Grátis, código aberto e os dados ficam no seu PC</li>
+                </ul>
+                <div class="botoes">
+                  <a href="https://github.com/QG-Digital/cora-crm/releases/latest/download/CORA-CRM-windows.zip" class="btn laranja"><i class="fas fa-download"></i> Baixar para Windows</a>
+                  <a href="cora-crm.html" class="btn linha">Como funciona</a>
+                  <a href="https://github.com/QG-Digital/cora-crm" target="_blank" rel="noopener" class="btn linha"><i class="fab fa-github"></i> Código</a>
+                </div>
+              </div>
+              <img class="produto-tela" src="img/cora-crm/painel-cliente.webp" width="1366" height="720" alt="Conversa do WhatsApp com a ficha do cliente do CORA CRM ao lado" loading="lazy">
             </article>
 
             <article class="produto" role="tabpanel" id="p-extrator" aria-labelledby="t-extrator" hidden>
@@ -356,23 +376,6 @@
           <details><summary>O Extrator de Empresas é pago?</summary><p>Não, é gratuito pra todo mundo. Se ele te ajudar, dá pra apoiar a QG.Digital com uma doação a partir de R$ 10, direto no aplicativo. <a href="extrator.html">Saiba mais</a>.</p></details>
         </div>
       </div>
-      <div class="ondas" data-para="mar"></div>
-    </section>
-
-    <!-- ======================= afiliados ======================= -->
-    <section class="afiliados mar" id="afiliados">
-      <div class="faixa contato-grade">
-        <div>
-          <h2>Indique e ganhe 20% de cada pagamento.</h2>
-          <p>Crie seu código na hora e indique os aplicativos da QG.Digital. Enquanto o cliente continuar pagando, a comissão cai no seu Pix.</p>
-          <a class="btn laranja grande" href="https://afiliados.qgdigital.workers.dev/" target="_blank" rel="noopener">Quero ser afiliado</a>
-        </div>
-        <dl class="contatos">
-          <div><dt>Um código só</dt><dd>LocalInsta, Ponto do Estoque e Para o Seu Negócio</dd></div>
-          <div><dt>Quando cai</dt><dd>7 dias depois do Pix do cliente, 30 no cartão</dd></div>
-          <div><dt>Já é afiliado?</dt><dd><a href="https://afiliados.qgdigital.workers.dev/#login" target="_blank" rel="noopener">Entrar na sua conta</a></dd></div>
-        </dl>
-      </div>
       <div class="ondas" data-para="laranja"></div>
     </section>
 
@@ -400,9 +403,9 @@
         <a href="#topo" class="marca"><img src="img/qg-logo-branca.png" alt="QG.Digital" width="84" height="70"></a>
         <p>Produtos digitais que automatizam o dia a dia de quem tem um negócio.</p>
       </div>
-      <nav aria-label="Produtos"><h4>Produtos</h4><a href="https://localinsta.com.br/" target="_blank" rel="noopener">LocalInsta</a><a href="extrator.html">Extrator de Empresas</a><a href="pesquisa-receita.html">Pesquisa Receita</a><a href="ponto-do-estoque.html">Ponto do Estoque</a><a href="para-o-seu-negocio.html">Para o Seu Negócio</a><a href="#light-studio">Light Studio</a></nav>
+      <nav aria-label="Produtos"><h4>Produtos</h4><a href="https://localinsta.com.br/" target="_blank" rel="noopener">LocalInsta</a><a href="cora-crm.html">CORA CRM</a><a href="extrator.html">Extrator de Empresas</a><a href="pesquisa-receita.html">Pesquisa Receita</a><a href="ponto-do-estoque.html">Ponto do Estoque</a><a href="para-o-seu-negocio.html">Para o Seu Negócio</a><a href="#light-studio">Light Studio</a></nav>
       <nav aria-label="LocalInsta"><h4>LocalInsta</h4><a href="https://localinsta.com.br/privacidade.html" target="_blank" rel="noopener">Privacidade</a><a href="https://localinsta.com.br/termos.html" target="_blank" rel="noopener">Termos de uso</a><a href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener">Instagram</a></nav>
-      <nav aria-label="Empresa"><h4>Empresa</h4><a href="#sobre">A QG Digital</a><a href="#fundador">Fundador</a><a href="#trajetoria">Trajetória</a><a href="#duvidas">Dúvidas</a><a href="https://afiliados.qgdigital.workers.dev/" target="_blank" rel="noopener">Afiliados</a><a href="#contato">Contato</a></nav>
+      <nav aria-label="Empresa"><h4>Empresa</h4><a href="#sobre">A QG Digital</a><a href="#fundador">Fundador</a><a href="#trajetoria">Trajetória</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav>
     </div>
     <p class="faixa legal">© 2026 QG.Digital, CNPJ 60.291.431/0001-86, Londrina, Paraná.</p>
   </footer>
