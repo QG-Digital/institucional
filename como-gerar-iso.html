@@ -31,8 +31,9 @@
     window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
     gtag('js',new Date());gtag('config','G-907HZXWV6Z');
     document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
-    var app=/light-windows\/releases/.test(h)?'light_studio':/wa\.me/.test(h)?'whatsapp':'';
-    if(app)gtag('event',app==='whatsapp'?'contato_whatsapp':'generate_lead',{app_name:app,link_url:h});},true);
+    var app=/cora-crm\/releases/.test(h)?'cora_crm':/light-windows\/releases/.test(h)?'light_studio':/extrator-v|ExtratorEmpresas/.test(h)?'extrator':/pesquisa-receita-v|PesquisaReceita/.test(h)?'pesquisa_receita':/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
+    if(!app)return;var baixou=/\/releases\/(latest\/)?download\//.test(h);
+    gtag('event',app==='whatsapp'?'contato_whatsapp':baixou?'baixou_app':'generate_lead',{app_name:app,link_url:h,pagina:location.pathname});},true);
   </script>
 </head>
 <body id="topo" class="pagina-guia">
