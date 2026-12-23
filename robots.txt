@@ -1,0 +1,5 @@
+# Todo mundo pode ler, inclusive as IAs
+User-agent: *
+Allow: /
+
+Sitemap: https://felqgdigital.com.br/sitemap.xml
