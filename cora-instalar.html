@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Como instalar o CORA CRM | QG.Digital</title>
+  <meta name="description" content="CORA CRM: o WhatsApp do computador com a ficha do cliente ao lado de cada conversa, funil de vendas, produtos e pedido em PDF. Grátis para Windows.">
+  <link rel="canonical" href="https://felqgdigital.com.br/cora-instalar.html">
+  <meta name="theme-color" content="#0d1b3e">
+  <link rel="icon" href="img/qg-logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/novo.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-907HZXWV6Z"></script>
+  <script>
+    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('js',new Date());gtag('config','G-907HZXWV6Z');
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
+    var app=/cora-crm\/releases/.test(h)?'cora_crm':/light-windows\/releases/.test(h)?'light_studio':/extrator-v|ExtratorEmpresas/.test(h)?'extrator':/pesquisa-receita-v|PesquisaReceita/.test(h)?'pesquisa_receita':/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
+    if(!app)return;var baixou=/\/releases\/(latest\/)?download\//.test(h);
+    gtag('event',app==='whatsapp'?'contato_whatsapp':baixou?'baixou_app':'generate_lead',{app_name:app,link_url:h,pagina:location.pathname});},true);
+  </script>
+  <meta property="og:title" content="CORA CRM: WhatsApp com CRM de vendas">
+  <meta property="og:description" content="A ficha do cliente do lado de cada conversa. Funil, produtos e pedido em PDF. Grátis para Windows.">
+  <meta property="og:url" content="https://felqgdigital.com.br/cora-instalar.html">
+  <meta property="og:image" content="https://felqgdigital.com.br/img/cora-crm/painel-cliente.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"CORA CRM","operatingSystem":"Windows 10, Windows 11","applicationCategory":"BusinessApplication","softwareVersion":"1.0.0","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"publisher":{"@type":"Organization","name":"QG.Digital","url":"https://felqgdigital.com.br/"},"downloadUrl":"https://github.com/QG-Digital/cora-crm/releases/latest/download/CORA-CRM-windows.zip"}
+  </script>
+  <style>
+    .recursos { padding: 70px 0 20px; }
+    .recursos h2, .galeria h2 { font-size: clamp(26px, 3vw, 36px); max-width: 20em; }
+    .recursos > .faixa > p { margin-top: 10px; max-width: 42em; }
+    .recursos-grade { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; margin-top: 34px; border-top: 1px solid var(--linha); }
+    .recursos-grade div { padding: 22px 24px 22px 0; border-bottom: 1px solid var(--linha); }
+    .recursos-grade div:not(:nth-child(3n+1)) { padding-left: 24px; border-left: 1px solid var(--linha); }
+    .recursos-grade b { display: block; font-family: var(--titulo); color: var(--tinta); font-size: 16.5px; }
+    .recursos-grade span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.5; }
+    .galeria { padding: 50px 0 40px; }
+    .galeria-grade { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 26px; }
+    .galeria .print { margin-top: 0; }
+    .hero-cora .botoes { margin-top: 28px; }
+    .hero-cora .print { margin-top: 44px; position: relative; z-index: 1; }
+    .compilar { padding: 20px 0 50px; }
+    .compilar .caixa { background: var(--branco); border-radius: 18px; padding: 28px; box-shadow: 0 1px 0 var(--linha), 0 16px 40px rgba(13, 27, 62, .08); display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; }
+    .compilar h2 { font-size: 24px; }
+    .compilar p { margin-top: 8px; max-width: 46em; }
+    @media (max-width: 900px) {
+      .recursos-grade { grid-template-columns: 1fr; }
+      .recursos-grade div, .recursos-grade div:not(:nth-child(3n+1)) { padding: 18px 0; border-left: 0; }
+      .galeria-grade, .compilar .caixa { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body id="topo" class="pagina-guia">
+
+  <header class="topo rolou" id="cabecalho">
+    <div class="faixa">
+      <a href="index.html" class="marca" aria-label="QG.Digital, página inicial"><img src="img/qg-logo-branca.png" alt="QG.Digital" width="58" height="48"></a>
+      <nav class="abas" id="abas" aria-label="Seções da página">
+        <a href="#recursos">O que faz</a>
+        <a href="#instalar">Como instalar</a>
+        <a href="#compilar">Código</a>
+        <a href="#duvidas">Dúvidas</a>
+      </nav>
+      <a class="zap" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20CORA%20CRM" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>Falar no WhatsApp</span></a>
+      <button class="menu" id="menu" aria-label="Abrir o menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="guia-topo mar hero-cora">
+      <div class="faixa">
+        <a class="voltar" href="cora-crm.html"><i class="fas fa-arrow-left"></i> Voltar pros produtos</a>
+        <h1>O WhatsApp do computador, com a ficha do cliente do lado.</h1>
+        <p class="guia-sub">O CORA CRM abre o seu WhatsApp no Windows e mostra, ao lado de cada conversa, quem é aquele cliente, em que etapa da venda ele está e o que já aconteceu com ele. Monte o pedido em PDF e mande na conversa sem trocar de programa.</p>
+        <ul class="guia-resumo">
+          <li><i class="fas fa-circle-check"></i> Grátis, sem mensalidade</li>
+          <li><i class="fas fa-lock"></i> Seus clientes ficam no seu PC</li>
+          <li><i class="fab fa-windows"></i> Windows 10 e 11</li>
+          <li><i class="fab fa-github"></i> Código aberto</li>
+        </ul>
+        <div class="botoes">
+          <a href="https://github.com/QG-Digital/cora-crm/releases/latest/download/CORA-CRM-windows.zip" class="btn laranja grande"><i class="fas fa-download"></i> Baixar para Windows</a>
+          <a href="#instalar" class="btn vazado grande"><i class="fas fa-list-ol"></i> Como instalar</a>
+        </div>
+        <figure class="print"><img src="img/cora-crm/painel-cliente.webp" width="1366" height="720" alt="Conversa aberta no CORA CRM com a ficha do cliente à direita: status, etapa, ocorrências, anotações e dados" fetchpriority="high"><figcaption>A conversa no meio e a ficha do cliente à direita. O status <b>Ativo</b> pinta a borda de verde.</figcaption></figure>
+      </div>
+      <div class="ondas" data-para="nevoa"></div>
+    </section>
+
+    <section class="recursos nevoa" id="recursos">
+      <div class="faixa">
+        <h2>Tudo o que você anota no caderno, do lado da conversa.</h2>
+        <p>Feito pra quem vende pelo WhatsApp: loja, representante, distribuidora, prestador de serviço.</p>
+        <div class="recursos-grade">
+          <div><b>Ficha do cliente</b><span>Empresa, cidade, vendedor, vários CNPJs com busca automática na Receita e os códigos que o cliente tem no seu sistema.</span></div>
+          <div><b>Status que pinta a tela</b><span>Ativo, Inativo ou Bloqueado. Com cliente bloqueado, o campo de mensagem trava pra ninguém vender pra quem não pode.</span></div>
+          <div><b>Ocorrências e anotações</b><span>Registre reclamação com motivo e prioridade, anote o combinado e marque na agenda. O histórico guarda tudo.</span></div>
+          <div><b>Funil de vendas</b><span>Novo, Em contato, Orçamento, Negociação, Ganho. Arraste o cartão do cliente. Crie funis de Pós-venda e Cobrança.</span></div>
+          <div><b>Produtos com preço</b><span>Código, nome, preço e unidade: por unidade, m², metro, caixa ou kg. Importa de planilha.</span></div>
+          <div><b>Pedido em PDF na conversa</b><span>Busque os produtos, ponha desconto, frete e validade. O PDF sai pronto e vai direto pro cliente no WhatsApp.</span></div>
+          <div><b>Arquivos do cliente</b><span>Boleto, contrato e foto ficam guardados na ficha. Arraste do Windows ou da conversa.</span></div>
+          <div><b>Relatório e Power BI</b><span>Mensagens, clientes e vendas de 7, 30 ou 90 dias por vendedor. Exporta para Excel e Power BI.</span></div>
+          <div><b>Do seu jeito</b><span>Modo escuro, claro ou com as suas cores. Escolha os botões, campos e abas que aparecem.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="galeria nevoa">
+      <div class="faixa">
+        <h2>Veja por dentro</h2>
+        <div class="galeria-grade">
+          <figure class="print"><img src="img/cora-crm/funil.webp" width="1366" height="720" alt="Funil de vendas com colunas por etapa e cartões de clientes" loading="lazy"><figcaption><b>Funil:</b> arraste o cartão quando o cliente avança.</figcaption></figure>
+          <figure class="print"><img src="img/cora-crm/pedido-arquivos-relatorio.webp" width="1398" height="720" alt="Abas Pedido, Arquivos e Relatório da ficha do cliente" loading="lazy"><figcaption><b>Pedido, arquivos e relatório</b> na própria ficha.</figcaption></figure>
+          <figure class="print"><img src="img/cora-crm/modo-claro.webp" width="1366" height="720" alt="O CORA CRM no modo claro" loading="lazy"><figcaption><b>Modo claro</b>, pra quem prefere.</figcaption></figure>
+          <figure class="print"><img src="img/cora-crm/personalizar.webp" width="1366" height="720" alt="Tela Personalizar com as cores do app e dos status" loading="lazy"><figcaption><b>Personalizar:</b> cores, botões, campos e abas.</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="guia nevoa" id="instalar">
+      <div class="faixa guia-grade">
+
+        <aside class="guia-precisa">
+          <h2>Antes de começar, separe</h2>
+          <ul>
+            <li><i class="fas fa-desktop"></i><span><b>Um computador com Windows 10 ou 11</b> (64 bits)</span></li>
+            <li><i class="fab fa-whatsapp"></i><span><b>O celular com o seu WhatsApp</b>, normal ou Business</span></li>
+            <li><i class="fas fa-clock"></i><span><b>Uns 3 minutos</b></span></li>
+          </ul>
+          <div class="nota laranja-nota"><b>Precisa saber:</b> o CORA CRM é um cliente de WhatsApp não oficial, sem ligação com o WhatsApp ou a Meta. Use por sua conta.</div>
+        </aside>
+
+        <ol class="passos-guia">
+          <li id="passo-1">
+            <span class="num-passo">1</span>
+            <div>
+              <h3>Baixe o CORA CRM</h3>
+              <p>Clique no botão abaixo. Vai baixar um arquivo chamado <b>CORA-CRM-windows.zip</b> para a pasta Downloads.</p>
+              <a class="btn laranja" href="https://github.com/QG-Digital/cora-crm/releases/latest/download/CORA-CRM-windows.zip"><i class="fas fa-download"></i> Baixar para Windows</a>
+              <p>Alguns navegadores avisam que o arquivo <b>"não é baixado com frequência"</b>. É só porque o programa é novo e pouca gente baixou ainda. Clique em <b>Manter</b>.</p>
+              <figure class="print"><img src="img/cora-crm/aviso-download.webp" width="1350" height="750" alt="Aviso do navegador sobre arquivo pouco baixado, com destaque no botão Manter" loading="lazy"><figcaption>Se o navegador avisar, clique em <b>Manter</b>.</figcaption></figure>
+            </div>
+          </li>
+
+          <li id="passo-2">
+            <span class="num-passo">2</span>
+            <div>
+              <h3>Extraia a pasta</h3>
+              <p>Na pasta Downloads, clique com o <b>botão direito</b> no arquivo <b>CORA-CRM-windows.zip</b> e escolha <b>Extrair tudo</b>, depois <b>Extrair</b>. Vai aparecer uma pasta chamada <b>CORA-CRM-windows</b>.</p>
+              <figure class="print"><img src="img/cora-crm/extrair.webp" width="1350" height="750" alt="Pasta Downloads com o menu do botão direito aberto e destaque em Extrair tudo" loading="lazy"><figcaption>Botão direito no arquivo › <b>Extrair tudo</b> › <b>Extrair</b>.</figcaption></figure>
+              <p class="dica atencao"><i class="fas fa-triangle-exclamation"></i> Não abra o programa de dentro do zip. Extraia antes, senão os seus dados não ficam salvos direito.</p>
+            </div>
+          </li>
+
+          <li id="passo-3">
+            <span class="num-passo">3</span>
+            <div>
+              <h3>Abra o CORA CRM</h3>
+              <p>Dentro da pasta, dê dois cliques em <b>CORA-CRM.exe</b>.</p>
+              <p>Na primeira vez, o Windows mostra uma tela azul dizendo <b>"O Windows protegeu o computador"</b>. Pode ficar tranquilo, isso é esperado. Faça assim:</p>
+              <figure class="print"><img src="img/cora-crm/aviso-windows-1.webp" width="1350" height="750" alt="Tela azul O Windows protegeu o computador com destaque no link Mais informações" loading="lazy"><figcaption>Primeiro, clique em <b>Mais informações</b>. Não clique em "Não executar".</figcaption></figure>
+              <figure class="print"><img src="img/cora-crm/aviso-windows-2.webp" width="1350" height="750" alt="Tela azul depois de clicar em Mais informações, com destaque no botão Executar assim mesmo" loading="lazy"><figcaption>Depois, clique em <b>Executar assim mesmo</b>. Pronto: daqui em diante o Windows não pergunta mais.</figcaption></figure>
+              <div class="nota laranja-nota"><b>Por que essa tela aparece?</b> O Windows mostra esse aviso para todo programa que ainda não tem uma <b>assinatura digital paga</b> da Microsoft, ou que ainda foi baixado por pouca gente. Ele não quer dizer que o programa tem vírus: quer dizer que o Windows ainda não conhece ele. O CORA CRM é gratuito e tem o <a href="https://github.com/QG-Digital/cora-crm" target="_blank" rel="noopener">código aberto no GitHub</a>, onde qualquer pessoa pode conferir o que ele faz. O aviso aparece só na primeira vez que você abre.</div>
+            </div>
+          </li>
+
+          <li id="passo-4">
+            <span class="num-passo">4</span>
+            <div>
+              <h3>Conecte o seu WhatsApp</h3>
+              <p>Vai aparecer um QR code. No celular, abra o WhatsApp e toque em <b>⋮</b> (no iPhone, <b>Configurações</b>), depois em <b>Aparelhos conectados</b> e <b>Conectar um aparelho</b>. Aponte a câmera para o QR code.</p>
+              <p class="dica"><i class="fas fa-lightbulb"></i> É o mesmo jeito de entrar no WhatsApp Web. Depois de conectar, o celular não precisa ficar ligado.</p>
+            </div>
+          </li>
+
+          <li id="passo-5">
+            <span class="num-passo">5</span>
+            <div>
+              <h3>Escolha o visual e comece</h3>
+              <p>Na primeira vez, o CORA CRM pergunta se você quer o <b>modo escuro</b> ou o <b>claro</b> e o seu nome de vendedor. Depois abra uma conversa: a ficha do cliente aparece à direita. Clique em <b>Ativo</b>, preencha os dados e em <b>Salvar cliente</b>.</p>
+              <figure class="print"><img src="img/cora-crm/boas-vindas.webp" width="1366" height="720" alt="Tela de boas-vindas do CORA CRM com a escolha entre modo escuro e claro" loading="lazy"><figcaption>As boas-vindas: escolha o modo e diga o seu nome.</figcaption></figure>
+              <p class="dica"><i class="fas fa-lightbulb"></i><span>Quer um atalho na área de trabalho? Clique com o botão direito em <b>CORA-CRM.exe</b> › <b>Enviar para</b> › <b>Área de trabalho (criar atalho)</b>. No Windows 11, o "Enviar para" fica em <b>Mostrar mais opções</b>.</span></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="compilar nevoa" id="compilar">
+      <div class="faixa">
+        <div class="caixa">
+          <div>
+            <h2>Código aberto, pra conferir ou mudar</h2>
+            <p>O código do CORA CRM está no GitHub. Quer gerar o programa você mesmo? Baixe o código e dê dois cliques no <b>COMPILAR.bat</b>: ele instala o que falta e monta o <b>CORA-CRM.exe</b> sozinho. O passo a passo, com o que fazer se der erro, está no guia de compilação.</p>
+          </div>
+          <div class="botoes">
+            <a href="https://github.com/QG-Digital/cora-crm" target="_blank" rel="noopener" class="btn laranja"><i class="fab fa-github"></i> Ver o código</a>
+            <a href="https://github.com/QG-Digital/cora-crm/blob/main/COMO-COMPILAR.md" target="_blank" rel="noopener" class="btn linha"><i class="fas fa-hammer"></i> Como compilar</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guia-fim nevoa" id="duvidas">
+      <div class="faixa duvidas-grade">
+        <h2>Dúvidas comuns</h2>
+        <div class="faq">
+          <details><summary>Meus clientes vão pra algum servidor?</summary><p>Não. A ficha, o funil, os produtos e os pedidos ficam num arquivo no seu computador. As mensagens vão direto entre o seu PC e o WhatsApp, como no WhatsApp Web.</p></details>
+          <details><summary>É grátis mesmo?</summary><p>É. Sem mensalidade e sem cadastro. Se ele te ajudar, dá pra apoiar a QG pelo botão <b>Doar</b> dentro do app, mas não é obrigatório.</p></details>
+          <details><summary>Funciona com WhatsApp Business?</summary><p>Funciona. Ele entra como um aparelho conectado, igual ao WhatsApp Web.</p></details>
+          <details><summary>Como eu atualizo?</summary><p>Baixe o zip de novo nesta página e troque o <b>CORA-CRM.exe</b> antigo pelo novo. Seus clientes e o login continuam.</p></details>
+          <details><summary>Dá pra usar em dois computadores?</summary><p>Dá conectar o mesmo WhatsApp em mais de um PC. A ficha dos clientes, porém, fica em cada computador. Pra levar pra outro, copie a pasta <b>%LOCALAPPDATA%\paolino\zapfast</b>.</p></details>
+          <details><summary>A tela azul do Windows quer dizer que é vírus?</summary><p>Não. Ela aparece para programas sem assinatura digital paga ou que ainda foram baixados por pouca gente. O código do CORA CRM é aberto no GitHub pra quem quiser conferir, e o aviso só aparece na primeira vez. Se quiser, você pode passar o arquivo no antivírus antes de abrir.</p></details>
+          <details><summary>Corro risco de ser bloqueado?</summary><p>O CORA CRM não é oficial do WhatsApp. Usar clientes não oficiais pode violar os termos do WhatsApp e, em casos raros, levar ao bloqueio do número. Evite mandar mensagem em massa pra quem não te conhece.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contato laranja-bg">
+      <div class="faixa contato-grade">
+        <div>
+          <h2>Ficou alguma dúvida?</h2>
+          <p>Mande uma mensagem. Quem responde é quem fez o programa.</p>
+          <a class="btn escuro grande" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20CORA%20CRM" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Chamar no WhatsApp</a>
+        </div>
+        <div class="botoes">
+          <a href="https://github.com/QG-Digital/cora-crm/releases/latest/download/CORA-CRM-windows.zip" class="btn escuro"><i class="fas fa-download"></i> Baixar para Windows</a>
+          <a href="https://github.com/QG-Digital/cora-crm" target="_blank" rel="noopener" class="btn linha"><i class="fab fa-github"></i> Código aberto no GitHub</a>
+        </div>
+      </div>
+      <div class="ondas" data-para="mar"></div>
+    </section>
+  </main>
+
+  <footer class="rodape mar">
+    <div class="faixa rodape-grade">
+      <div>
+        <a href="index.html" class="marca"><img src="img/qg-logo-branca.png" alt="QG.Digital" width="84" height="70"></a>
+        <p>Produtos digitais que automatizam o dia a dia de quem tem um negócio.</p>
+      </div>
+      <nav aria-label="CORA CRM"><h4>CORA CRM</h4><a href="#recursos">O que faz</a><a href="https://github.com/QG-Digital/cora-crm" target="_blank" rel="noopener">Código no GitHub</a><a href="https://github.com/QG-Digital/cora-crm/releases" target="_blank" rel="noopener">Todas as versões</a></nav>
+      <nav aria-label="Esta página"><h4>Esta página</h4><a href="#instalar">Como instalar</a><a href="#compilar">Como compilar</a><a href="#duvidas">Dúvidas</a></nav>
+      <nav aria-label="Empresa"><h4>QG.Digital</h4><a href="index.html">Início</a><a href="cora-crm.html">Produtos</a><a href="index.html#duvidas">Dúvidas</a></nav>
+    </div>
+    <p class="faixa legal">© 2026 QG.Digital, CNPJ 60.291.431/0001-86, Londrina, Paraná. WhatsApp é marca da Meta; o CORA CRM não é afiliado ao WhatsApp. Baseado no ZapFast (MIT), de Carmine Paolino.</p>
+  </footer>
+
+  <script src="js/novo.js"></script>
+</body>
+</html>
