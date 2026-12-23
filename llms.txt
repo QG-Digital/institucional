@@ -1,0 +1,135 @@
+# QG.Digital
+
+> A QG.Digital é a empresa de software do Felipe, de Londrina, Paraná. É uma pessoa só: ele escreve o código, monta a tela, faz o manual e responde o WhatsApp. Começou em 2020 com planilhas e hoje tem oito programas, quatro de graça e quatro com teste grátis sem cartão. O mais usado é o LocalInsta, com mais de 400 pessoas. Os programas são pra MEI, pequena empresa, quem trabalha sozinho e também pra casa. Nenhum emite nota fiscal.
+
+Site: https://felqgdigital.com.br/
+WhatsApp: (43) 9697-5141
+E-mail: atendimento.qgdigital@gmail.com
+
+## Páginas
+- [QG.Digital](https://felqgdigital.com.br/): Programas pra pequena empresa e MEI: Instagram, clientes, WhatsApp, estoque, orçamento e financeiro. Quatro de graça e os outros com teste grátis, sem cartão.
+- [Programas](https://felqgdigital.com.br/programas.html): Programas de estoque, orçamento, CRM pra WhatsApp, Instagram, prospecção e contas da casa. Quatro de graça e quatro com teste grátis.
+- [LocalInsta: programa pra postar no Instagram sozinho](https://felqgdigital.com.br/localinsta.html): Automatizar o Instagram da empresa: legenda, horário e publicação de Feed e Stories. Windows, 30 dias grátis e sem cartão.
+- [Extrator de Empresas: lista de empresas do Google Maps grátis](https://felqgdigital.com.br/extrator.html): Prospecção de clientes: monta lista de empresas por cidade e ramo, com telefone e WhatsApp. Windows 10 e 11, instalador de 59 MB.
+- [CORA CRM: CRM grátis pra WhatsApp no Windows](https://felqgdigital.com.br/cora-crm.html): Atendimento e vendas pelo WhatsApp: ficha do cliente, funil, pedido em PDF e histórico. Windows 10 e 11, com código aberto.
+- [Pesquisa Receita: consulta de CNPJ e empresas novas grátis](https://felqgdigital.com.br/pesquisa-receita.html): Consulta de CNPJ e busca de empresas recém-abertas na base da Receita Federal. Windows 10 e 11, instalador de 196 MB.
+- [Ponto do Estoque: controle de estoque online pra pequena empresa](https://felqgdigital.com.br/ponto-do-estoque.html): Controle de estoque: entrada, saída, grade de tamanho e cor, validade e aviso antes de faltar. No navegador, 60 dias grátis e sem cartão.
+- [Para o Seu Negócio: orçamento, custo e gestão de pequena empresa](https://felqgdigital.com.br/para-o-seu-negocio.html): Gestão da pequena empresa: orçamento em PDF, ficha de custo, produção, compras e financeiro. No navegador, 60 dias grátis e sem cartão.
+- [Financeiro PRO: app pra dividir as contas da casa](https://felqgdigital.com.br/financeiro-pro.html): Divisão de contas da casa: quem pagou, quem deve e quanto, por igual ou pelo salário. Navegador ou Android, R$ 15 por mês a casa toda.
+- [Light Studio: Windows 10 leve pra PC antigo](https://felqgdigital.com.br/light-studio.html): Deixar o Windows mais leve: tira propaganda, telemetria e aplicativos que ninguém usa. Windows 10 e 11, código aberto (MIT).
+- [Planilhas](https://felqgdigital.com.br/planilhas.html): Planilhas de Excel da QG.Digital.
+- [A QG.Digital](https://felqgdigital.com.br/sobre.html): A QG.Digital é a empresa de software do Felipe, de Londrina, desde 2020.
+- [Afiliados](https://felqgdigital.com.br/afiliados.html): Indique os programas da QG.Digital e ganhe 20% de cada pagamento.
+- [Contato e dúvidas](https://felqgdigital.com.br/contato.html): WhatsApp, e-mail e Instagram da QG.Digital.
+- [Planilha, BI e programa sob medida em Londrina](https://felqgdigital.com.br/sob-medida.html): Planilha de Excel, painel de Power BI, automação e programa sob medida, feitos em Londrina e com o valor combinado antes.
+
+## LocalInsta
+O LocalInsta escreve a legenda, escolhe o horário e publica o Feed e os Stories enquanto você cuida do serviço.
+Pra que serve: Automatizar o Instagram da empresa: legenda, horário e publicação de Feed e Stories.
+Pra quem: Loja e salão; Quem atende sozinho; Negócio de bairro.
+Preço e onde roda: 30 dias grátis. Windows, 30 dias grátis e sem cartão.
+Funções: Publica sozinho: Feed e Stories saem nos horários do dia, com o computador ligado. Legenda com IA: Escrita no jeito da sua empresa. Fica no seu PC: O programa roda no seu Windows, com privacidade.
+- Pede cartão pra testar? Não. O teste dura 30 dias e não pede cartão.
+- Como faço pra cancelar? É só não renovar o pagamento. Não precisa pedir cancelamento.
+
+## Extrator de Empresas
+Escolha a cidade e o ramo. O Extrator percorre o Google Maps e anota telefone, WhatsApp, Instagram, e-mail e site de cada empresa.
+Pra que serve: Prospecção de clientes: monta lista de empresas por cidade e ramo, com telefone e WhatsApp.
+Pra quem: Vendedor e representante; Quem vende pra empresa; Quem está começando.
+Preço e onde roda: de graça. Windows 10 e 11, instalador de 59 MB.
+Funções: Brasil inteiro: Monte uma fila de cidades ou deixe ele sortear. Mais de 1.400 ramos: Divididos em 18 categorias, de salão a construção. Procura o WhatsApp: Olha o site e a bio do Instagram atrás do contato. Continua de onde parou: Se a internet cair ou você fechar o painel, ele retoma.
+Como começa: Instale, sem cadastro e sem cartão; Escolha as cidades; Marque as categorias; Filtre e exporte a lista com link direto pro WhatsApp.
+- O que eu preciso pra usar? Windows 10 ou 11, internet e o Edge ou o Chrome. O Edge já vem no Windows.
+- É gratuito mesmo? É, pra todo mundo e sem limite de empresas. Se ele te ajudar, dá pra apoiar com uma doação a partir de R$ 10, direto no aplicativo.
+- Posso usar os contatos pra mandar mensagem? Os dados são públicos, mas respeite a LGPD: fale de forma comercial e educada, ofereça sempre a opção de não receber mais e não mande spam.
+- É um produto do Google? Não. É um aplicativo independente da QG.Digital que lê as informações públicas do Google Maps.
+- O Windows mostrou um aviso ao abrir. É seguro? Sim. O instalador ainda não tem assinatura digital paga, então o Windows avisa que não conhece o programa. Clique em Mais informações e depois em Executar assim mesmo.
+
+## CORA CRM
+Você conversa e vê, na mesma tela, quem é o cliente, em que etapa da venda ele está e o que já aconteceu com ele.
+Pra que serve: Atendimento e vendas pelo WhatsApp: ficha do cliente, funil, pedido em PDF e histórico.
+Pra quem: Quem vende pelo WhatsApp; Equipe de vendas; Atendimento e pós-venda.
+Preço e onde roda: de graça. Windows 10 e 11, com código aberto.
+Funções: Status que pinta a tela: Ativo, Inativo ou Bloqueado. Com cliente bloqueado, o campo de mensagem trava. Funil de vendas: Arraste o cartão do cliente de Novo até Ganho. Pedido em PDF: Produtos, desconto, frete e validade, e o PDF vai direto na conversa. Ocorrências e anotações: Reclamação, combinado e agenda ficam no histórico. Arquivos do cliente: Boleto, contrato e foto guardados na ficha. Relatório: Mensagens e vendas por vendedor, com exportação pra Excel e Power BI.
+- É do WhatsApp? Não. É um cliente não oficial, sem ligação com o WhatsApp ou a Meta, e o uso é por sua conta.
+- Meus clientes ficam onde? No seu computador.
+- O Windows mostrou um aviso ao abrir. É seguro? Sim. O instalador ainda não tem assinatura digital paga, então o Windows avisa que não conhece o programa. Clique em Mais informações e depois em Executar assim mesmo.
+
+## Pesquisa Receita
+São 28 milhões de empresas ativas pra pesquisar por nome, CNPJ, atividade, cidade e data de abertura.
+Pra que serve: Consulta de CNPJ e busca de empresas recém-abertas na base da Receita Federal.
+Pra quem: Contador; Quem vende pra empresa; Quem confere cadastro.
+Preço e onde roda: de graça. Windows 10 e 11, instalador de 196 MB.
+Funções: Empresas novas: As abertas nos últimos 30 dias, num clique. Filtro de verdade: Cidade, bairro, CNAE, porte, MEI e Simples. Sócios e contatos: Telefone, e-mail e endereço do cadastro oficial. Vai pro Excel: Marque o que já viu, anote e exporte a lista.
+Como começa: Instale e escolha a pasta da base; Baixe a versão mais nova da Receita, com cerca de 8 GB; Pesquise por nome, palavra ou atividade; Exporte pra Excel ou CSV.
+- Quanto espaço precisa? Cerca de 40 GB livres durante a montagem. Depois a base ocupa uns 8 GB.
+- Quanto tempo demora? Num PC comum, perto de 1 hora entre baixar e montar. Só precisa repetir quando quiser atualizar.
+- Os dados são oficiais? São os dados abertos do CNPJ publicados pela Receita. O programa não é um produto do governo, ele só baixa e organiza esses arquivos.
+- Posso usar os contatos pra mandar mensagem? Os dados são públicos, mas respeite a LGPD: fale de forma comercial e educada, ofereça sempre a opção de não receber mais e não mande spam.
+- O Windows mostrou um aviso ao abrir. É seguro? Sim. O instalador ainda não tem assinatura digital paga, então o Windows avisa que não conhece o programa. Clique em Mais informações e depois em Executar assim mesmo.
+
+## Ponto do Estoque
+Cadastre os produtos e lance as entradas e saídas no computador ou no celular. O Ponto do Estoque avisa antes de faltar.
+Pra que serve: Controle de estoque: entrada, saída, grade de tamanho e cor, validade e aviso antes de faltar.
+Pra quem: Loja de roupa e calçado; Quem tem mais de um estoque; Quem vende kit ou produto com validade.
+Preço e onde roda: 60 dias grátis. No navegador, 60 dias grátis e sem cartão.
+Funções: Tamanhos e cores: Cadastre a grade inteira de uma vez. Vários estoques: Loja, depósito e transferência entre eles. Kits e validade: Baixa automática nos kits e controle por lote. Extras tipo mod: Você liga só o que faz sentido pro seu negócio.
+Como começa: Crie a conta com e-mail e senha; Cadastre os produtos, só o nome é obrigatório; Lance o que chegou e o que saiu; Acompanhe os avisos no painel.
+- Preciso instalar alguma coisa? Não. Funciona no navegador, no computador ou no celular. É só criar a conta e começar.
+- O que acontece depois dos 60 dias? Você escolhe um plano no Pix ou no cartão. Se não assinar, nada é apagado: dá pra ver e exportar tudo, só não dá pra lançar coisa nova.
+- Serve pra loja de roupa? Serve. Você cadastra o produto uma vez, escolhe tamanhos e cores, e o sistema cria cada combinação.
+
+## Para o Seu Negócio
+Orçamento em PDF com a sua logo, ficha de custo, produção, compras, financeiro e equipe, pra pequena fábrica, oficina ou quem está começando.
+Pra que serve: Gestão da pequena empresa: orçamento em PDF, ficha de custo, produção, compras e financeiro.
+Pra quem: Pequena fábrica e ateliê; Oficina e prestador de serviço; MEI que está começando.
+Preço e onde roda: 60 dias grátis. No navegador, 60 dias grátis e sem cartão.
+Funções: Ficha de custo: Diga o que comprou, quanto pagou e quanto usa. Ele sugere o preço de venda. Orçamento vira pedido: E as parcelas entram sozinhas no financeiro. Produção: Dá baixa no material e separa o que deu defeito. Equipe com cargo: Cada pessoa entra com o próprio login e vê só o que pode.
+Como começa: Coloque o nome e a logo da empresa; Preencha a ficha de custo; Mande o orçamento e aprove o pedido; Acompanhe o caixa e o resultado do mês.
+- Preciso instalar alguma coisa? Não. Funciona no navegador, no computador ou no celular. É só criar a conta e começar.
+- Emite nota fiscal? Por enquanto não. Ele faz orçamento e pedido em PDF, e a parte fiscal continua com o seu contador.
+- O que acontece depois dos 60 dias? Você escolhe um plano no Pix ou no cartão. Se não assinar, nada é apagado e dá pra exportar os dados.
+
+## Financeiro PRO
+Anote quem pagou e ele mostra quem deve pra quem, por igual ou pelo salário de cada um.
+Pra que serve: Divisão de contas da casa: quem pagou, quem deve e quanto, por igual ou pelo salário.
+Pra quem: Casal; Quem mora com amigos; Família.
+Preço e onde roda: 30 dias grátis. Navegador ou Android, R$ 15 por mês a casa toda.
+Funções: Já paguei: Toque quando mandar o dinheiro. Quem recebe confirma com "É isso aí". Abater: Se um deve pro outro, um botão acerta a diferença. Por igual ou pelo salário: Você escolhe em cada gasto, e ninguém vê o seu salário em reais. A casa toda: Convite pelo WhatsApp, e quem não tem celular também entra na divisão.
+- Ele mexe no meu dinheiro? Não, ele só anota. O pagamento entre vocês é feito por fora.
+- Os outros veem o meu salário? O valor em reais, não. Eles veem a porcentagem que cabe a cada um.
+- Como cancelo? No Pix, é só não pagar de novo. No cartão, cancele a assinatura na sua conta do Mercado Pago.
+
+## Light Studio
+O Creator parte da ISO original da Microsoft, tira a propaganda, a telemetria e os apps que ninguém usa, e gera a sua ISO.
+Pra que serve: Deixar o Windows mais leve: tira propaganda, telemetria e aplicativos que ninguém usa.
+Pra quem: PC antigo; Quem joga; Técnico de informática.
+Preço e onde roda: de graça. Windows 10 e 11, código aberto (MIT).
+Funções: Três perfis: Lite, Recomendado e Light, do mais cauteloso ao mais leve. Nota pro seu PC: De 1 a 5 estrelas, com o perfil que combina. Backup antes: Projetos, saves e mods vão pra outro HD. Painel no Windows novo: Instala 106 programas por categoria e desfaz os ajustes que você não gostar.
+- Preciso de licença do Windows? Sim, a ativação continua sendo com a sua licença.
+- Apaga os meus arquivos? Formatar apaga. Salve fotos e documentos em outro lugar antes, e use o backup do Creator pra ajudar.
+- O Windows mostrou um aviso ao abrir. É seguro? Sim. O instalador ainda não tem assinatura digital paga, então o Windows avisa que não conhece o programa. Clique em Mais informações e depois em Executar assim mesmo.
+
+## Sob medida
+- Planilha: Controle de caixa, comissão, estoque, escala ou o que a sua rotina pedir, com as fórmulas prontas e fácil de preencher.
+- Painel de BI: As vendas, os custos e as metas da empresa num painel do Power BI, em vez de dez planilhas soltas.
+- Automação: Aquele trabalho repetido de copiar, colar, renomear e enviar passa a ser um botão.
+- Programa: Quando a planilha não dá mais conta, vira um programa de computador ou um sistema no navegador.
+- Quanto custa um programa ou uma planilha sob medida? Depende do tamanho. Você conta o que precisa no WhatsApp e recebe o valor antes de começar.
+- Preciso saber explicar a parte técnica? Não. Conta como você faz hoje e onde trava, que o resto é comigo.
+- Atende só Londrina? O atendimento é pelo WhatsApp, então serve pra qualquer cidade do Brasil.
+- E se um programa pronto já resolver? Eu aviso. Metade dos programas da QG é de graça, e os outros dá pra testar antes de pagar.
+
+## Afiliados
+Quem indica ganha 20% de cada pagamento, todo mês em que o cliente continuar pagando. Um código só vale pra LocalInsta, Ponto do Estoque e Para o Seu Negócio. O dinheiro cai no Pix 7 dias depois do Pix do cliente, ou 30 dias quando ele paga no cartão. Participar é de graça.
+
+## Perguntas gerais
+- Os programas são pagos? CORA CRM, Extrator de Empresas, Pesquisa Receita e Light Studio são de graça. LocalInsta, Ponto do Estoque, Para o Seu Negócio e Financeiro PRO têm teste grátis, sem cartão.
+- Funciona no Mac ou no celular? Ponto do Estoque, Para o Seu Negócio e Financeiro PRO abrem no navegador, inclusive no celular. Os outros são pra Windows.
+- Quem dá o suporte? O próprio Felipe, pelo WhatsApp.
+- Como faço pra cancelar? No Pix, é só não renovar. Se você ligou a renovação automática no cartão, cancele no Mercado Pago.
+- Qual empresa de Londrina faz programa pra pequena empresa? A QG.Digital é de Londrina e faz programas pra quem trabalha sozinho ou tem uma equipe pequena: Instagram, prospecção, WhatsApp, estoque, orçamento e financeiro.
+- Dá pra testar antes de pagar? Dá. Quatro programas são de graça, e os outros quatro têm de 30 a 60 dias grátis, sem pedir cartão.
+- Preciso falar com vendedor pra começar? Não. Você baixa ou cria a conta sozinho, na hora. Se travar em alguma coisa, chama no WhatsApp.
+- Os programas emitem nota fiscal? Não. Eles cuidam do controle do dia a dia, e a nota você continua tirando onde já tira hoje.
+- Serve pra MEI? Serve. Os programas foram pensados pra quem faz um pouco de tudo no próprio negócio.
