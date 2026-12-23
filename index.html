@@ -3,6 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    /* Modos do site: o normal é o padrão. Quem escolhe o Console volta direto pra ele (cookie qg_modo, 1 ano). */
+    (function(){var q=/[?&]modo=(normal|console)/.exec(location.search);
+    if(q){document.cookie='qg_modo='+q[1]+'; path=/; max-age=31536000; SameSite=Lax';history.replaceState(null,'',location.pathname+location.hash);}
+    var m=q?q[1]:(/(?:^|; )qg_modo=(\w+)/.exec(document.cookie)||[])[1];
+    if(m==='console')location.replace('console.html'+location.hash);})();
+  </script>
   <title>QG.Digital | Tecnologia que trabalha por você</title>
   <meta name="description" content="A QG.Digital cria produtos digitais que automatizam o dia a dia de quem tem um negócio: LocalInsta, CORA CRM, Extrator de Empresas, Pesquisa Receita, Ponto do Estoque, Para o Seu Negócio e Financeiro PRO. Londrina, PR.">
   <link rel="canonical" href="https://felqgdigital.com.br/">
@@ -69,6 +76,7 @@
         <a href="#duvidas">Dúvidas</a>
         <a href="#afiliados">Afiliados</a>
       </nav>
+      <a class="afil" href="#afiliados">Afiliados</a>
       <a class="zap" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20aplicativos%20da%20QG.Digital" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i><span>Falar no WhatsApp</span></a>
       <button class="menu" id="menu" aria-label="Abrir o menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
     </div>
@@ -448,6 +456,20 @@
     <p class="faixa legal">© 2026 QG.Digital, CNPJ 60.291.431/0001-86, Londrina, Paraná.</p>
   </footer>
 
+  <!-- troca de modo: normal ou console -->
+  <details class="modos" id="modos">
+    <summary>Modos</summary>
+    <div>
+      <a href="#topo" aria-current="true"><b>Normal</b><small>O site de sempre</small></a>
+      <a href="index.html?modo=console"><b>Console</b><small>Abertura 3D e menu de videogame</small></a>
+    </div>
+  </details>
+  <script>
+    (function(){var m=document.getElementById('modos');
+    document.addEventListener('click',function(e){if(!m.contains(e.target)||e.target.closest('a'))m.open=false;});
+    document.addEventListener('keydown',function(e){if(e.key==='Escape')m.open=false;});
+    m.querySelector('a[href*=console]').addEventListener('click',function(){if(window.gtag)gtag('event','trocou_modo',{modo:'console'});});})();
+  </script>
   <script src="js/novo.js"></script>
 </body>
 </html>
