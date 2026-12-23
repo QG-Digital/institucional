@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QG.Digital | Aperte pra entrar</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://felqgdigital.com.br/">
+<meta name="description" content="O site da QG.Digital no modo console: abertura 3D e menu de videogame com todos os programas.">
+<meta property="og:title" content="QG.Digital | Aperte pra entrar">
+<meta property="og:description" content="Todos os programas da QG.Digital num menu de videogame.">
+<meta property="og:image" content="https://felqgdigital.com.br/img/og/qgdigital.jpg">
+<meta name="theme-color" content="#050b1c">
+<link rel="icon" href="img/qg-logo.svg">
+<link rel="stylesheet" href="css/console.css">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-907HZXWV6Z"></script>
+  <script>
+    window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+    gtag('js',new Date());gtag('config','G-907HZXWV6Z');
+    document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
+    var app=/cora-crm\/releases/.test(h)?'cora_crm':/light-windows\/releases/.test(h)?'light_studio':/extrator-v|ExtratorEmpresas/.test(h)?'extrator':/pesquisa-receita-v|PesquisaReceita/.test(h)?'pesquisa_receita':/financeiropro/.test(h)?'financeiro_pro':/paraoseunegocio/.test(h)?'para_o_seu_negocio':/pontodoestoque/.test(h)?'ponto_do_estoque':/localinsta\.com\.br/.test(h)?'localinsta':/wa\.me/.test(h)?'whatsapp':'';
+    if(!app)return;var baixou=/\/releases\/(latest\/)?download\//.test(h);
+    gtag('event',app==='whatsapp'?'contato_whatsapp':baixou?'baixou_app':'generate_lead',{app_name:app,link_url:h,pagina:location.pathname});},true);
+  </script>
+</head>
+<body data-tela="titulo">
+<canvas id="mundo" aria-hidden="true"></canvas>
+
+<header class="barra">
+  <a class="marca" href="#menu" aria-label="QG.Digital, menu principal"><span id="s-marca"></span></a>
+  <p class="lugar" id="lugar" aria-live="polite"></p>
+  <div class="trocar" id="trocar" hidden><button id="ant" aria-label="Programa anterior">‹</button><button id="prox" aria-label="Próximo programa">›</button></div>
+  <a class="normal" href="index.html?modo=normal">Modo normal</a>
+  <button class="som" id="som" aria-pressed="true">Som ligado</button>
+</header>
+
+<main>
+<section class="tela" id="t-titulo">
+  <span id="s-titulo"></span>
+  <h1 class="so-leitor">QG.Digital, tecnologia que trabalha por você</h1>
+  <button class="aperte" id="aperte"><span class="so-tecla">Aperte Enter pra entrar</span><span class="so-toque">Toque pra entrar</span></button>
+  <p class="rodape-titulo">© 2026 QG.Digital. Londrina, Paraná. <a href="index.html?modo=normal">Voltar pro modo normal</a></p>
+</section>
+
+<section class="tela" id="t-menu">
+  <nav aria-label="Menu principal"><ul class="menu">
+<li><a href="#programas" data-frase="Oito programas, quatro deles de graça.">Programas</a></li>
+<li><a href="#empresa" data-frase="Quem faz, de Londrina, desde 2020.">A QG.Digital</a></li>
+<li><a href="#afiliados" data-frase="Indique e ganhe 20% de cada pagamento.">Afiliados</a></li>
+<li><a href="#duvidas" data-frase="O que sempre perguntam antes de baixar.">Dúvidas</a></li>
+<li><a href="#contato" data-frase="WhatsApp direto com quem desenvolve.">Contato</a></li>
+<li><a href="#config" data-frase="Som, imagem e efeitos.">Configurações</a></li>
+  </ul><p class="frase" id="frase"></p></nav>
+  <span id="s-menu"></span>
+</section>
+
+<section class="tela rola" id="t-programas">
+  <div class="filtros" role="group" aria-label="Filtrar programas"><button data-f="" aria-pressed="true">Todos</button><button data-f="gratis" aria-pressed="false">De graça</button><button data-f="teste" aria-pressed="false">Com teste grátis</button></div>
+  <ul class="grade">
+<li data-tipo="teste"><a href="#localinsta" data-i="0"><span class="slot"></span><b>LocalInsta</b></a></li>
+<li data-tipo="gratis"><a href="#cora" data-i="1"><span class="slot"></span><b>CORA CRM</b></a></li>
+<li data-tipo="gratis"><a href="#extrator" data-i="2"><span class="slot"></span><b>Extrator de Empresas</b></a></li>
+<li data-tipo="gratis"><a href="#receita" data-i="3"><span class="slot"></span><b>Pesquisa Receita</b></a></li>
+<li data-tipo="teste"><a href="#estoque" data-i="4"><span class="slot"></span><b>Ponto do Estoque</b></a></li>
+<li data-tipo="teste"><a href="#negocio" data-i="5"><span class="slot"></span><b>Para o Seu Negócio</b></a></li>
+<li data-tipo="teste"><a href="#financeiro" data-i="6"><span class="slot"></span><b>Financeiro PRO</b></a></li>
+<li data-tipo="gratis"><a href="#light" data-i="7"><span class="slot"></span><b>Light Studio</b></a></li>
+  </ul>
+  <div class="resumo" id="resumo"><b></b><span></span><em class="selo"></em></div>
+</section>
+
+<section class="tela rola" id="t-detalhe">
+  <span id="s-detalhe" title="Arraste pra girar"></span>
+<article class="ficha" id="f-localinsta" data-i="0" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="https://localinsta.com.br/img/painel.webp" alt="Tela do LocalInsta"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">LocalInsta</h2><p class="meta"><span class="selo teste">30 dias grátis</span> Roda no Windows</p>
+<p>Escreve as legendas, escolhe os horários e publica o Feed e os Stories do seu Instagram enquanto você cuida do negócio.</p><ul><li>Publica Feed e Stories sozinho</li><li>Legendas escritas com IA, no jeito da sua empresa</li><li>30 dias grátis pra testar, sem cartão</li></ul><div class="botoes"><a class="btn principal" href="https://localinsta.com.br/" target="_blank" rel="noopener">Baixar para Windows</a><a class="btn" href="https://www.instagram.com/app.localinsta/" target="_blank" rel="noopener">Ver no Instagram</a></div></div></article>
+<article class="ficha" id="f-cora" data-i="1" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/cora-crm/painel-cliente.webp" alt="Tela do CORA CRM"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">CORA CRM</h2><p class="meta"><span class="selo gratis">Grátis</span> Roda no Windows</p>
+<p>O WhatsApp do computador com a ficha do cliente do lado de cada conversa. Funil de vendas, produtos e pedido em PDF sem trocar de programa.</p><ul><li>Status que pinta a conversa: Ativo, Inativo ou Bloqueado</li><li>Relatório e exportação pra Excel e Power BI</li><li>Código aberto, e os dados ficam no seu PC</li></ul><div class="botoes"><a class="btn principal" href="https://github.com/QG-Digital/cora-crm/releases/latest/download/CORA-CRM-windows.zip">Baixar para Windows</a><a class="btn" href="cora-crm.html">Como funciona</a><a class="btn" href="https://github.com/QG-Digital/cora-crm" target="_blank" rel="noopener">Código</a></div></div></article>
+<article class="ficha" id="f-extrator" data-i="2" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/extrator/painel.webp" alt="Tela do Extrator de Empresas"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">Extrator de Empresas</h2><p class="meta"><span class="selo gratis">Grátis</span> Roda no Windows</p>
+<p>Percorre o Google Maps cidade por cidade e monta uma lista de empresas com telefone, WhatsApp, Instagram, e-mail e site.</p><ul><li>Brasil inteiro, por cidade ou no modo aleatório</li><li>Mais de 1.400 ramos em 18 categorias</li><li>100% gratuito, roda no seu Windows</li></ul><div class="botoes"><a class="btn principal" href="https://github.com/QG-Digital/institucional/releases/download/extrator-v3.0.0/Instalador_ExtratorEmpresas_v3.0.0.exe">Baixar para Windows</a><a class="btn" href="extrator.html">Como funciona</a></div></div></article>
+<article class="ficha" id="f-receita" data-i="3" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/pesquisa-receita/inicio.webp" alt="Tela do Pesquisa Receita"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">Pesquisa Receita</h2><p class="meta"><span class="selo gratis">Grátis</span> Roda no Windows</p>
+<p>Baixa a base oficial de CNPJ da Receita Federal e deixa você pesquisar por nome, CNPJ, atividade, cidade e data de abertura.</p><ul><li>Base completa, atualizada com um clique</li><li>Empresas abertas nos últimos 30 dias, com telefone e sócios</li><li>100% gratuito, sem API</li></ul><div class="botoes"><a class="btn principal" href="https://github.com/QG-Digital/institucional/releases/download/pesquisa-receita-v3.1.0/Instalador_PesquisaReceita_v3.1.0.exe">Baixar para Windows</a><a class="btn" href="pesquisa-receita.html">Como funciona</a></div></div></article>
+<article class="ficha" id="f-estoque" data-i="4" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/ponto-do-estoque/painel.webp" alt="Tela do Ponto do Estoque"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">Ponto do Estoque</h2><p class="meta"><span class="selo teste">60 dias grátis</span> Abre no navegador e no celular</p>
+<p>Cadastre os produtos, registre entradas e saídas e saiba na hora o que está acabando, no computador ou no celular.</p><ul><li>Entradas, saídas, transferências e aviso de estoque baixo</li><li>Tamanhos e cores: a grade inteira de uma vez</li><li>60 dias grátis, sem cartão. Depois, Pix ou cartão</li></ul><div class="botoes"><a class="btn principal" href="https://pontodoestoque.qgdigital.workers.dev/" target="_blank" rel="noopener">Começar grátis</a><a class="btn" href="ponto-do-estoque.html">Como funciona</a></div></div></article>
+<article class="ficha" id="f-negocio" data-i="5" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/para-o-seu-negocio/painel.webp" alt="Tela do Para o Seu Negócio"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">Para o Seu Negócio</h2><p class="meta"><span class="selo teste">60 dias grátis</span> Abre no navegador e no celular</p>
+<p>Orçamento em PDF com a sua logo, quanto custa fazer cada produto, produção, compras, financeiro, equipe e estoque.</p><ul><li>Ficha de custo que sugere o preço de venda</li><li>Orçamento vira pedido e as parcelas entram no financeiro</li><li>60 dias grátis, sem cartão. Depois, Pix ou cartão</li></ul><div class="botoes"><a class="btn principal" href="https://paraoseunegocio.qgdigital.workers.dev/" target="_blank" rel="noopener">Começar grátis</a><a class="btn" href="para-o-seu-negocio.html">Como funciona</a></div></div></article>
+<article class="ficha" id="f-financeiro" data-i="6" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/financeiro-pro/painel.webp" alt="Tela do Financeiro PRO"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">Financeiro PRO</h2><p class="meta"><span class="selo teste">30 dias grátis</span> Abre no navegador e no celular</p>
+<p>O divisor de contas da casa, no celular. Anote quem pagou e veja quem deve pra quem, por igual ou pelo salário de cada um.</p><ul><li>Já paguei, É isso aí e Abater, com um toque</li><li>Casa inteira, com convite pelo WhatsApp</li><li>30 dias grátis, sem cartão. Depois, R$ 15 por mês a casa</li></ul><div class="botoes"><a class="btn principal" href="https://financeiropro.qgdigital.workers.dev/" target="_blank" rel="noopener">Começar grátis</a><a class="btn" href="https://financeiropro.qgdigital.workers.dev/?assinatura=1" target="_blank" rel="noopener">Assinar R$ 15/mês</a><a class="btn" href="financeiro-pro.html">Como funciona</a></div></div></article>
+<article class="ficha" id="f-light" data-i="7" hidden>
+<div class="ficha-tela"><div class="tv"><img data-src="img/light-studio/leveza.png" alt="Tela do Light Studio"></div></div>
+<div class="ficha-texto"><h2 tabindex="-1">Light Studio</h2><p class="meta"><span class="selo gratis">Código aberto</span> Roda no Windows</p>
+<p>Monta um Windows 10 leve a partir da ISO original da Microsoft. Você escolhe o que sai, o que volta instalado e o que vai pro backup.</p><ul><li>Três perfis prontos: Lite, Recomendado e Light</li><li>Backup de projetos, saves e mods em outro HD</li><li>Gratuito e de código aberto (MIT)</li></ul><div class="botoes"><a class="btn principal" href="https://github.com/QG-Digital/light-windows/releases/latest/download/LightStudio-Creator-Windows.zip">Baixar o Creator</a><a class="btn" href="https://drive.google.com/file/d/1efs_tYw3PYuht_JrJmNgcAYrrBD0cQcJ/view?usp=sharing" target="_blank" rel="noopener">Baixar a ISO</a><a class="btn" href="como-gerar-iso.html">Como gerar sua ISO</a><a class="btn" href="https://github.com/QG-Digital/light-windows" target="_blank" rel="noopener">Código</a></div></div></article>
+</section>
+
+<section class="tela rola" id="t-empresa"><div class="texto">
+  <h2 tabindex="-1">Uma empresa de software feita por uma pessoa.</h2>
+  <div class="dupla">
+    <div><p>A QG.Digital começou em 2020, resolvendo problemas do dia a dia, como dividir contas. Cresceu pra programas que qualquer pessoa consegue usar.</p>
+    <p>Todo programa vem com tutorial no primeiro uso. Os de Windows rodam na sua máquina, e os seus dados ficam com você.</p></div>
+    <div class="fundador"><img data-src="https://qg-digital.github.io/portifolio-felipe/assets/profile-nwMFlJck.jpg" alt="Felipe Indejejczak" width="112" height="112">
+    <p><b>Felipe dos Santos Indejejczak</b><br>Fundador e desenvolvedor. Faz cada produto, do código ao atendimento.<br><a href="https://qg-digital.github.io/portifolio-felipe/" target="_blank" rel="noopener">Ver o portfólio</a></p></div>
+  </div>
+  <h3>Progresso até aqui</h3>
+  <ol class="fases">
+    <li><b>2020</b><p>Tudo começa no Excel, com planilhas básicas.</p></li>
+    <li><b>Dados</b><p>VBA, Power Query e Power BI pra outras empresas.</p></li>
+    <li><b>Apps</b><p>Nasce o Divisor de Contas.</p></li>
+    <li><b>IA</b><p>O estudo vai pra C#, Python e Node.</p></li>
+    <li><b>LocalInsta</b><p>Mais de 400 pessoas usando.</p></li>
+    <li class="agora"><b>2026</b><p>Oito programas no ar.</p></li>
+  </ol>
+</div></section>
+
+<section class="tela rola" id="t-afiliados"><div class="texto curto">
+  <h2 tabindex="-1">Indique e ganhe 20% de cada pagamento.</h2>
+  <p>Crie seu código na hora e indique os programas da QG.Digital. Enquanto o cliente continuar pagando, a comissão cai no seu Pix.</p>
+  <dl><div><dt>Um código só</dt><dd>LocalInsta, Ponto do Estoque e Para o Seu Negócio</dd></div><div><dt>Quando cai</dt><dd>7 dias depois do Pix do cliente, 30 no cartão</dd></div></dl>
+  <div class="botoes"><a class="btn principal" href="https://afiliados.qgdigital.workers.dev/" target="_blank" rel="noopener">Quero ser afiliado</a><a class="btn" href="https://afiliados.qgdigital.workers.dev/#login" target="_blank" rel="noopener">Entrar na minha conta</a></div>
+</div></section>
+
+<section class="tela rola" id="t-duvidas"><div class="texto curto">
+  <h2 tabindex="-1">Perguntas que sempre chegam.</h2>
+  <details><summary>O LocalInsta pede cartão pra testar?</summary><p>Não. O teste grátis dura 30 dias e não pede cartão.</p></details>
+  <details><summary>Funciona no Mac ou no celular?</summary><p>LocalInsta, CORA CRM, Extrator, Pesquisa Receita e Light Studio são pra Windows. Ponto do Estoque, Para o Seu Negócio e Financeiro PRO abrem no navegador, inclusive no celular.</p></details>
+  <details><summary>Como faço pra cancelar?</summary><p>É só não renovar o pagamento. Não precisa pedir cancelamento.</p></details>
+  <details><summary>O Extrator de Empresas é pago?</summary><p>Não, é gratuito pra todo mundo. Se ele te ajudar, dá pra apoiar com uma doação a partir de R$ 10, direto no aplicativo.</p></details>
+</div></section>
+
+<section class="tela rola" id="t-contato"><div class="texto curto">
+  <h2 tabindex="-1">Bora conversar?</h2>
+  <p>O jeito mais rápido é o WhatsApp. Tire dúvidas sobre os programas ou pergunte o que vem por aí.</p>
+  <dl><div><dt>E-mail</dt><dd><a href="mailto:atendimento.qgdigital@gmail.com">atendimento.qgdigital@gmail.com</a></dd></div><div><dt>Instagram</dt><dd><a href="https://www.instagram.com/quebra_galho.digital/" target="_blank" rel="noopener">@quebra_galho.digital</a></dd></div><div><dt>Onde</dt><dd>Londrina, Paraná</dd></div></dl>
+  <div class="botoes"><a class="btn principal" href="https://wa.me/554396975141?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20QG.Digital%20e%20quero%20saber%20mais." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+</div></section>
+
+<section class="tela rola" id="t-config"><div class="texto curto">
+  <h2 tabindex="-1">Configurações</h2>
+  <div class="opcoes">
+    <button data-op="som"><span>Som do menu</span><b></b></button>
+    <button data-op="ambiente"><span>Som de fundo</span><b></b></button>
+    <button data-op="tubo"><span>Imagem de TV de tubo</span><b></b></button>
+    <button data-op="efeitos"><span>Efeitos</span><b></b></button>
+    <button data-op="abertura"><span>Ver a abertura de novo</span><b>›</b></button>
+    <a href="index.html?modo=normal"><span>Voltar pro modo normal</span><b>›</b></a>
+  </div>
+</div></section>
+</main>
+
+<footer class="dicas" id="dicas"><span class="so-tecla d-setas"><kbd>Setas</kbd> Mover</span><span class="so-tecla"><kbd>Enter</kbd> Escolher</span><span class="so-tecla d-troca"><kbd>Q</kbd><kbd>E</kbd> Trocar programa</span><button id="voltar"><kbd class="so-tecla">Esc</kbd> Voltar</button></footer>
+<div class="tubo" aria-hidden="true"></div>
+<script src="js/console.js"></script>
+</body>
+</html>
